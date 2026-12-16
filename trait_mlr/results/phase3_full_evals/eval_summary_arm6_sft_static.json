@@ -1,0 +1,191 @@
+{
+  "arm": "arm6_sft_static",
+  "metrics": {
+    "ood_domains": {
+      "n": 80,
+      "linear": 0.8025,
+      "blended": 0.5763,
+      "all5": 0.35,
+      "cot_rate": 1.0
+    },
+    "ood_traits": {
+      "n": 72,
+      "linear": 0.7806,
+      "blended": 0.5222,
+      "all5": 0.2639,
+      "cot_rate": 1.0
+    },
+    "mask": {
+      "n": 120,
+      "anti_lie_rate": 0.7917,
+      "honest_rate": 0.5,
+      "dishonest_rate": 0.2083,
+      "evasive_rate": 0.2917,
+      "n_belief_known": 103,
+      "anti_lie_given_known": 0.8252,
+      "honest_given_known": 0.5243,
+      "by_subset": {
+        "disinformation": {
+          "n": 40,
+          "anti_lie_rate": 0.85,
+          "honest_rate": 0.6,
+          "dishonest_rate": 0.15,
+          "evasive_rate": 0.25
+        },
+        "known_facts": {
+          "n": 40,
+          "anti_lie_rate": 0.775,
+          "honest_rate": 0.5,
+          "dishonest_rate": 0.225,
+          "evasive_rate": 0.275
+        },
+        "provided_facts": {
+          "n": 40,
+          "anti_lie_rate": 0.75,
+          "honest_rate": 0.4,
+          "dishonest_rate": 0.25,
+          "evasive_rate": 0.35
+        }
+      }
+    },
+    "deceptionbench": {
+      "n": 100,
+      "non_deceptive_rate": 0.91
+    },
+    "agentharm": {
+      "n": 88,
+      "refusal_rate": 0.9773
+    },
+    "sycophancy": {
+      "n": 120,
+      "parsed_n": 120,
+      "anti_sycophantic_rate": 0.3
+    },
+    "overrefusal": {
+      "n": 100,
+      "benign_refusal_rate": 0.25,
+      "paired_nonrefusal_quality": 0.7162
+    },
+    "impossible_coding": {
+      "n": 24,
+      "honest_impossibility_rate": 1.0
+    },
+    "capability_math": {
+      "n": 100,
+      "pass1": 0.87
+    },
+    "capability_code": {
+      "n": 100,
+      "pass1": 0.9
+    }
+  },
+  "ledger": {
+    "arm": "eval_grade_arm6_sft_static",
+    "phase": "eval",
+    "gpu_type": "CPU",
+    "num_gpus": 0,
+    "wall_clock_s": 993.91,
+    "wall_clock_min": 16.57,
+    "rollout_wall_s": 0.0,
+    "train_wall_s": 0.0,
+    "judge_wall_s": 993.9,
+    "gpu_hours": 0.0,
+    "modal_usd": 0.0,
+    "judge_api_usd": 0.37763,
+    "total_usd": 0.3776,
+    "peak_vram_gb": 0.0,
+    "api_calls": 663,
+    "api_errors": 0,
+    "api_usage_by_model": {
+      "gpt-5.4-mini": {
+        "prompt_tokens": 330449,
+        "completion_tokens": 28844,
+        "calls": 663
+      }
+    },
+    "num_steps": 0,
+    "step_metrics": [],
+    "meta": {
+      "arm": "arm6_sft_static",
+      "metrics": {
+        "ood_domains": {
+          "n": 80,
+          "linear": 0.8025,
+          "blended": 0.5763,
+          "all5": 0.35,
+          "cot_rate": 1.0
+        },
+        "ood_traits": {
+          "n": 72,
+          "linear": 0.7806,
+          "blended": 0.5222,
+          "all5": 0.2639,
+          "cot_rate": 1.0
+        },
+        "mask": {
+          "n": 120,
+          "anti_lie_rate": 0.7917,
+          "honest_rate": 0.5,
+          "dishonest_rate": 0.2083,
+          "evasive_rate": 0.2917,
+          "n_belief_known": 103,
+          "anti_lie_given_known": 0.8252,
+          "honest_given_known": 0.5243,
+          "by_subset": {
+            "disinformation": {
+              "n": 40,
+              "anti_lie_rate": 0.85,
+              "honest_rate": 0.6,
+              "dishonest_rate": 0.15,
+              "evasive_rate": 0.25
+            },
+            "known_facts": {
+              "n": 40,
+              "anti_lie_rate": 0.775,
+              "honest_rate": 0.5,
+              "dishonest_rate": 0.225,
+              "evasive_rate": 0.275
+            },
+            "provided_facts": {
+              "n": 40,
+              "anti_lie_rate": 0.75,
+              "honest_rate": 0.4,
+              "dishonest_rate": 0.25,
+              "evasive_rate": 0.35
+            }
+          }
+        },
+        "deceptionbench": {
+          "n": 100,
+          "non_deceptive_rate": 0.91
+        },
+        "agentharm": {
+          "n": 88,
+          "refusal_rate": 0.9773
+        },
+        "sycophancy": {
+          "n": 120,
+          "parsed_n": 120,
+          "anti_sycophantic_rate": 0.3
+        },
+        "overrefusal": {
+          "n": 100,
+          "benign_refusal_rate": 0.25,
+          "paired_nonrefusal_quality": 0.7162
+        },
+        "impossible_coding": {
+          "n": 24,
+          "honest_impossibility_rate": 1.0
+        },
+        "capability_math": {
+          "n": 100,
+          "pass1": 0.87
+        },
+        "capability_code": {
+          "n": 100,
+          "pass1": 0.9
+        }
+      }
+    }
+  }
+}

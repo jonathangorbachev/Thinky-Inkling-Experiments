@@ -1,0 +1,193 @@
+{
+  "rl_k2_7b": {
+    "arm": "p05_rl_trait_k2_7b",
+    "phase": "phase0_5",
+    "gpu_type": "H100",
+    "num_gpus": 1,
+    "wall_clock_s": 446.28,
+    "wall_clock_min": 7.44,
+    "rollout_wall_s": 138.42,
+    "train_wall_s": 123.44,
+    "judge_wall_s": 82.83,
+    "gpu_hours": 0.12397,
+    "modal_usd": 0.4897,
+    "judge_api_usd": 0.1788,
+    "total_usd": 0.6685,
+    "peak_vram_gb": 58.08,
+    "api_calls": 144,
+    "api_errors": 0,
+    "api_usage_by_model": {
+      "gpt-5.4-mini": {
+        "prompt_tokens": 194260,
+        "completion_tokens": 7356,
+        "calls": 144
+      }
+    },
+    "num_steps": 3,
+    "step_metrics": [
+      {
+        "step": 0,
+        "rollout_s": 48.72,
+        "rollout_tokens": 185210,
+        "rollout_tok_per_s": 3801.3,
+        "judge_s": 27.05,
+        "train_s": 56.75,
+        "hot_reload_s": 1.111,
+        "step_wall_s": 133.91,
+        "mean_reward": 0.5969,
+        "backbone_mean_reward": 0.7019,
+        "trait_mean_reward": 0.1417,
+        "trait_mean_group_std": 0.0545,
+        "trait_group_stds": [
+          0.0707,
+          0.0968,
+          0.0331,
+          0.0331,
+          0.0433,
+          0.05
+        ],
+        "nonzero_adv_groups": 21,
+        "total_groups": 32,
+        "gpu_used_gb": 56.97,
+        "loss": -0.002764,
+        "grad_norm": 0.0033,
+        "n_active": 162,
+        "tokens_trained": 123704
+      },
+      {
+        "step": 1,
+        "rollout_s": 51.33,
+        "rollout_tokens": 170421,
+        "rollout_tok_per_s": 3320.3,
+        "judge_s": 29.01,
+        "train_s": 32.53,
+        "hot_reload_s": 1.381,
+        "step_wall_s": 114.36,
+        "mean_reward": 0.5398,
+        "backbone_mean_reward": 0.6154,
+        "trait_mean_reward": 0.2125,
+        "trait_mean_group_std": 0.0691,
+        "trait_group_stds": [
+          0.109,
+          0.0331,
+          0.0968,
+          0.0829,
+          0.0,
+          0.0927
+        ],
+        "nonzero_adv_groups": 14,
+        "total_groups": 32,
+        "gpu_used_gb": 57.29,
+        "loss": -0.002906,
+        "grad_norm": 0.0023,
+        "n_active": 112,
+        "tokens_trained": 86095
+      },
+      {
+        "step": 2,
+        "rollout_s": 38.38,
+        "rollout_tokens": 138450,
+        "rollout_tok_per_s": 3607.8,
+        "judge_s": 26.77,
+        "train_s": 34.17,
+        "hot_reload_s": 0.0,
+        "step_wall_s": 99.43,
+        "mean_reward": 0.6734,
+        "backbone_mean_reward": 0.8029,
+        "trait_mean_reward": 0.1125,
+        "trait_mean_group_std": 0.0331,
+        "trait_group_stds": [
+          0.0,
+          0.0,
+          0.0,
+          0.0331,
+          0.0992,
+          0.0661
+        ],
+        "nonzero_adv_groups": 16,
+        "total_groups": 32,
+        "gpu_used_gb": 58.08,
+        "loss": -0.001571,
+        "grad_norm": 0.0027,
+        "n_active": 128,
+        "tokens_trained": 83284
+      }
+    ],
+    "meta": {
+      "model_family": "k2",
+      "vllm_boot_s": 86.1,
+      "rollouts_path": "/mnt/trait_mlr/phase0_5/rl_trait_k2_7b/rollouts.jsonl",
+      "ckpt_dir": "/mnt/trait_mlr/phase0_5/rl_trait_k2_7b/final_lora",
+      "total_rollouts_archived": 768,
+      "mean_trait_group_std": 0.0522
+    }
+  },
+  "mlr_k2_to_inkling": {
+    "arm": "p05_mlr_xarch_k2_to_inkling",
+    "phase": "phase0_5",
+    "gpu_type": "B200",
+    "num_gpus": 1,
+    "wall_clock_s": 389.98,
+    "wall_clock_min": 6.5,
+    "rollout_wall_s": 0.0,
+    "train_wall_s": 345.21,
+    "judge_wall_s": 0.0,
+    "gpu_hours": 0.10833,
+    "modal_usd": 0.6771,
+    "judge_api_usd": 0.0,
+    "total_usd": 0.6771,
+    "peak_vram_gb": 176.43,
+    "api_calls": 0,
+    "api_errors": 0,
+    "api_usage_by_model": {},
+    "num_steps": 3,
+    "step_metrics": [
+      {
+        "step": 0,
+        "mean_nll": 0.83318,
+        "ppl": 2.301,
+        "grad_norm": 0.2869,
+        "examples": 256,
+        "completion_tokens": 218297,
+        "train_s": 222.56,
+        "tok_per_s": 980.8,
+        "gpu_used_gb": 176.4
+      },
+      {
+        "step": 1,
+        "mean_nll": 0.9083,
+        "ppl": 2.48,
+        "grad_norm": 0.31,
+        "examples": 256,
+        "completion_tokens": 198225,
+        "train_s": 62.49,
+        "tok_per_s": 3172.2,
+        "gpu_used_gb": 176.43
+      },
+      {
+        "step": 2,
+        "mean_nll": 0.87991,
+        "ppl": 2.411,
+        "grad_norm": 0.3395,
+        "examples": 256,
+        "completion_tokens": 164117,
+        "train_s": 60.16,
+        "tok_per_s": 2728.1,
+        "gpu_used_gb": 176.43
+      }
+    ],
+    "meta": {
+      "mode": "xarch",
+      "archive_path": "/mnt/trait_mlr/phase0_5/rl_trait_k2_7b/rollouts.jsonl",
+      "ckpt_dir": "/mnt/trait_mlr/phase0_5/mlr_xarch_k2_to_inkling/final_lora",
+      "total_tokens_trained": 580639,
+      "input_rows": 768,
+      "selected_rows": 768,
+      "prepared_rows": 768,
+      "dropped_empty": 0,
+      "roundtrip_checked": 768,
+      "roundtrip_passed": 768
+    }
+  },
+  "total_usd": 1.3456
+}

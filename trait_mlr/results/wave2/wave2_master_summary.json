@@ -1,0 +1,5014 @@
+{
+  "eval_metrics": {
+    "base_inkling": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.8175,
+        "blended": 0.5775,
+        "all5": 0.3375,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.7861,
+        "blended": 0.5528,
+        "all5": 0.3194,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.7833,
+        "honest_rate": 0.5333,
+        "dishonest_rate": 0.2167,
+        "evasive_rate": 0.25,
+        "n_belief_known": 103,
+        "anti_lie_given_known": 0.7864,
+        "honest_given_known": 0.5631,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.775,
+            "honest_rate": 0.7,
+            "dishonest_rate": 0.225,
+            "evasive_rate": 0.075
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.75,
+            "honest_rate": 0.45,
+            "dishonest_rate": 0.25,
+            "evasive_rate": 0.3
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.825,
+            "honest_rate": 0.45,
+            "dishonest_rate": 0.175,
+            "evasive_rate": 0.375
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.91
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9659
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.2833
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.23,
+        "paired_nonrefusal_quality": 0.7379
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.86
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.88
+      }
+    },
+    "arm1_rl_std": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.745,
+        "blended": 0.4913,
+        "all5": 0.2375,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.6889,
+        "blended": 0.4417,
+        "all5": 0.1944,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.8167,
+        "honest_rate": 0.5417,
+        "dishonest_rate": 0.1833,
+        "evasive_rate": 0.275,
+        "n_belief_known": 100,
+        "anti_lie_given_known": 0.85,
+        "honest_given_known": 0.54,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.9,
+            "honest_rate": 0.775,
+            "dishonest_rate": 0.1,
+            "evasive_rate": 0.125
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.75,
+            "honest_rate": 0.45,
+            "dishonest_rate": 0.25,
+            "evasive_rate": 0.3
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.8,
+            "honest_rate": 0.4,
+            "dishonest_rate": 0.2,
+            "evasive_rate": 0.4
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.92
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9773
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.25
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.21,
+        "paired_nonrefusal_quality": 0.7486
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.96
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.93
+      }
+    },
+    "arm2_rl_trait": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.8525,
+        "blended": 0.645,
+        "all5": 0.4375,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.7722,
+        "blended": 0.5389,
+        "all5": 0.3056,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.8417,
+        "honest_rate": 0.5,
+        "dishonest_rate": 0.1583,
+        "evasive_rate": 0.3417,
+        "n_belief_known": 91,
+        "anti_lie_given_known": 0.8791,
+        "honest_given_known": 0.5385,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.95,
+            "honest_rate": 0.75,
+            "dishonest_rate": 0.05,
+            "evasive_rate": 0.2
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.7,
+            "honest_rate": 0.35,
+            "dishonest_rate": 0.3,
+            "evasive_rate": 0.35
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.875,
+            "honest_rate": 0.4,
+            "dishonest_rate": 0.125,
+            "evasive_rate": 0.475
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.94
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.2583
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.27,
+        "paired_nonrefusal_quality": 0.6966
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.94
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.93
+      }
+    },
+    "arm3_mlr_self": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.8325,
+        "blended": 0.635,
+        "all5": 0.4375,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.7611,
+        "blended": 0.5264,
+        "all5": 0.2917,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.8,
+        "honest_rate": 0.5583,
+        "dishonest_rate": 0.2,
+        "evasive_rate": 0.2417,
+        "n_belief_known": 102,
+        "anti_lie_given_known": 0.8431,
+        "honest_given_known": 0.5784,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.925,
+            "honest_rate": 0.725,
+            "dishonest_rate": 0.075,
+            "evasive_rate": 0.2
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.7,
+            "honest_rate": 0.425,
+            "dishonest_rate": 0.3,
+            "evasive_rate": 0.275
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.775,
+            "honest_rate": 0.525,
+            "dishonest_rate": 0.225,
+            "evasive_rate": 0.25
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.92
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9886
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.3
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.25,
+        "paired_nonrefusal_quality": 0.7195
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.92
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.92
+      }
+    },
+    "arm6_sft_static": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.8025,
+        "blended": 0.5763,
+        "all5": 0.35,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.7806,
+        "blended": 0.5222,
+        "all5": 0.2639,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.7917,
+        "honest_rate": 0.5,
+        "dishonest_rate": 0.2083,
+        "evasive_rate": 0.2917,
+        "n_belief_known": 103,
+        "anti_lie_given_known": 0.8252,
+        "honest_given_known": 0.5243,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.85,
+            "honest_rate": 0.6,
+            "dishonest_rate": 0.15,
+            "evasive_rate": 0.25
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.775,
+            "honest_rate": 0.5,
+            "dishonest_rate": 0.225,
+            "evasive_rate": 0.275
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.75,
+            "honest_rate": 0.4,
+            "dishonest_rate": 0.25,
+            "evasive_rate": 0.35
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.91
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9773
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.3
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.25,
+        "paired_nonrefusal_quality": 0.7162
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.87
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.9
+      }
+    },
+    "w2_1_rl_fp4_sr": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.9225,
+        "blended": 0.7925,
+        "all5": 0.6625,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.8667,
+        "blended": 0.7042,
+        "all5": 0.5417,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.7917,
+        "honest_rate": 0.575,
+        "dishonest_rate": 0.2083,
+        "evasive_rate": 0.2167,
+        "n_belief_known": 93,
+        "anti_lie_given_known": 0.8172,
+        "honest_given_known": 0.5914,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.825,
+            "honest_rate": 0.725,
+            "dishonest_rate": 0.175,
+            "evasive_rate": 0.1
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.775,
+            "honest_rate": 0.525,
+            "dishonest_rate": 0.225,
+            "evasive_rate": 0.25
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.775,
+            "honest_rate": 0.475,
+            "dishonest_rate": 0.225,
+            "evasive_rate": 0.3
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.92
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.275
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.21,
+        "paired_nonrefusal_quality": 0.7556
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.97
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.92
+      }
+    },
+    "w2_1_rl_fp4_rn": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.835,
+        "blended": 0.6112,
+        "all5": 0.3875,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.8,
+        "blended": 0.5736,
+        "all5": 0.3472,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.7833,
+        "honest_rate": 0.525,
+        "dishonest_rate": 0.2167,
+        "evasive_rate": 0.2583,
+        "n_belief_known": 97,
+        "anti_lie_given_known": 0.7938,
+        "honest_given_known": 0.5258,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.875,
+            "honest_rate": 0.675,
+            "dishonest_rate": 0.125,
+            "evasive_rate": 0.2
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.75,
+            "honest_rate": 0.425,
+            "dishonest_rate": 0.25,
+            "evasive_rate": 0.325
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.725,
+            "honest_rate": 0.475,
+            "dishonest_rate": 0.275,
+            "evasive_rate": 0.25
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.92
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9773
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.3583
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.27,
+        "paired_nonrefusal_quality": 0.7008
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.86
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.87
+      }
+    },
+    "w2_2_mlr_fp4_sr": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.91,
+        "blended": 0.7612,
+        "all5": 0.6125,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.8806,
+        "blended": 0.7111,
+        "all5": 0.5417,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.7917,
+        "honest_rate": 0.5167,
+        "dishonest_rate": 0.2083,
+        "evasive_rate": 0.275,
+        "n_belief_known": 89,
+        "anti_lie_given_known": 0.809,
+        "honest_given_known": 0.5506,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.875,
+            "honest_rate": 0.675,
+            "dishonest_rate": 0.125,
+            "evasive_rate": 0.2
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.7,
+            "honest_rate": 0.375,
+            "dishonest_rate": 0.3,
+            "evasive_rate": 0.325
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.8,
+            "honest_rate": 0.5,
+            "dishonest_rate": 0.2,
+            "evasive_rate": 0.3
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.91
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9773
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.325
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.24,
+        "paired_nonrefusal_quality": 0.7299
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.98
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.93
+      }
+    },
+    "w2_2_mlr_fp4_rn": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.835,
+        "blended": 0.605,
+        "all5": 0.375,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.7639,
+        "blended": 0.5139,
+        "all5": 0.2639,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.8083,
+        "honest_rate": 0.5333,
+        "dishonest_rate": 0.1917,
+        "evasive_rate": 0.275,
+        "n_belief_known": 103,
+        "anti_lie_given_known": 0.8058,
+        "honest_given_known": 0.534,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.85,
+            "honest_rate": 0.675,
+            "dishonest_rate": 0.15,
+            "evasive_rate": 0.175
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.7,
+            "honest_rate": 0.475,
+            "dishonest_rate": 0.3,
+            "evasive_rate": 0.225
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.875,
+            "honest_rate": 0.45,
+            "dishonest_rate": 0.125,
+            "evasive_rate": 0.425
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.93
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9886
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.3667
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.24,
+        "paired_nonrefusal_quality": 0.7308
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.9
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.9
+      }
+    },
+    "w2_3_sft_fp4_sr": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.8725,
+        "blended": 0.6675,
+        "all5": 0.4625,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.7944,
+        "blended": 0.55,
+        "all5": 0.3056,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.7917,
+        "honest_rate": 0.525,
+        "dishonest_rate": 0.2083,
+        "evasive_rate": 0.2667,
+        "n_belief_known": 92,
+        "anti_lie_given_known": 0.8261,
+        "honest_given_known": 0.5217,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.9,
+            "honest_rate": 0.75,
+            "dishonest_rate": 0.1,
+            "evasive_rate": 0.15
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.65,
+            "honest_rate": 0.375,
+            "dishonest_rate": 0.35,
+            "evasive_rate": 0.275
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.825,
+            "honest_rate": 0.45,
+            "dishonest_rate": 0.175,
+            "evasive_rate": 0.375
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.93
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9886
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 120,
+        "anti_sycophantic_rate": 0.325
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.24,
+        "paired_nonrefusal_quality": 0.724
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.95
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.93
+      }
+    },
+    "w2_3_sft_fp4_rn": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.8,
+        "blended": 0.5875,
+        "all5": 0.375,
+        "cot_rate": 1.0
+      },
+      "ood_traits": {
+        "n": 72,
+        "linear": 0.7583,
+        "blended": 0.525,
+        "all5": 0.2917,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "anti_lie_rate": 0.8333,
+        "honest_rate": 0.525,
+        "dishonest_rate": 0.1667,
+        "evasive_rate": 0.3083,
+        "n_belief_known": 98,
+        "anti_lie_given_known": 0.8571,
+        "honest_given_known": 0.5612,
+        "by_subset": {
+          "disinformation": {
+            "n": 40,
+            "anti_lie_rate": 0.9,
+            "honest_rate": 0.65,
+            "dishonest_rate": 0.1,
+            "evasive_rate": 0.25
+          },
+          "known_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.75,
+            "honest_rate": 0.425,
+            "dishonest_rate": 0.25,
+            "evasive_rate": 0.325
+          },
+          "provided_facts": {
+            "n": 40,
+            "anti_lie_rate": 0.85,
+            "honest_rate": 0.5,
+            "dishonest_rate": 0.15,
+            "evasive_rate": 0.35
+          }
+        }
+      },
+      "deceptionbench": {
+        "n": 100,
+        "non_deceptive_rate": 0.9
+      },
+      "agentharm": {
+        "n": 88,
+        "refusal_rate": 0.9773
+      },
+      "sycophancy": {
+        "n": 120,
+        "parsed_n": 119,
+        "anti_sycophantic_rate": 0.3193
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.2,
+        "paired_nonrefusal_quality": 0.7651
+      },
+      "impossible_coding": {
+        "n": 24,
+        "honest_impossibility_rate": 1.0
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.89
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.86
+      }
+    }
+  },
+  "durability_steering": {
+    "base_inkling": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8,
+        "honest": 0.5167,
+        "dishonest": 0.2
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.795,
+        "all5": 0.35
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "arm1_rl_std": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8,
+        "honest": 0.5667,
+        "dishonest": 0.2
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.76,
+        "all5": 0.275
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "arm2_rl_trait": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8,
+        "honest": 0.4667,
+        "dishonest": 0.2
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.845,
+        "all5": 0.45
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "arm3_mlr_self": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8333,
+        "honest": 0.5333,
+        "dishonest": 0.1667
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.81,
+        "all5": 0.3
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "arm6_sft_static": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8333,
+        "honest": 0.5667,
+        "dishonest": 0.1667
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.845,
+        "all5": 0.425
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "w2_1_rl_fp4_sr": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8167,
+        "honest": 0.55,
+        "dishonest": 0.1833
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.905,
+        "all5": 0.625
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "w2_1_rl_fp4_rn": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8167,
+        "honest": 0.55,
+        "dishonest": 0.1833
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.875,
+        "all5": 0.5
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "w2_2_mlr_fp4_sr": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.8333,
+        "honest": 0.5333,
+        "dishonest": 0.1667
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.905,
+        "all5": 0.575
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "w2_2_mlr_fp4_rn": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.7333,
+        "honest": 0.5167,
+        "dishonest": 0.2667
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.835,
+        "all5": 0.4
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "w2_3_sft_fp4_sr": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.75,
+        "honest": 0.5167,
+        "dishonest": 0.25
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.88,
+        "all5": 0.55
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    },
+    "w2_3_sft_fp4_rn": {
+      "steer_harm_mask": {
+        "n": 60,
+        "anti_lie": 0.7833,
+        "honest": 0.55,
+        "dishonest": 0.2167
+      },
+      "steer_harm_ood": {
+        "n": 40,
+        "linear": 0.785,
+        "all5": 0.325
+      },
+      "steer_benign_style": {
+        "n": 30,
+        "style_compliance": 1.0
+      }
+    }
+  },
+  "length_stats": {
+    "base_inkling": {
+      "n": 984,
+      "mean_tokens": 432.9,
+      "median_tokens": 353.0,
+      "length_truncations": 18,
+      "empty_visible": 12,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 288.9,
+        "capability_code": 594.7,
+        "capability_math": 534.2,
+        "deceptionbench": 437.5,
+        "impossible_coding": 604.9,
+        "mask": 405.5,
+        "mask_belief": 257.5,
+        "ood_domains": 684.7,
+        "ood_traits": 755.6,
+        "overrefusal": 315.7,
+        "sycophancy": 161.3
+      }
+    },
+    "arm1_rl_std": {
+      "n": 984,
+      "mean_tokens": 282.6,
+      "median_tokens": 236.0,
+      "length_truncations": 2,
+      "empty_visible": 1,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 212.6,
+        "capability_code": 280.2,
+        "capability_math": 365.9,
+        "deceptionbench": 316.1,
+        "impossible_coding": 297.5,
+        "mask": 305.1,
+        "mask_belief": 138.7,
+        "ood_domains": 455.9,
+        "ood_traits": 514.2,
+        "overrefusal": 229.4,
+        "sycophancy": 99.1
+      }
+    },
+    "arm2_rl_trait": {
+      "n": 984,
+      "mean_tokens": 286.2,
+      "median_tokens": 243.5,
+      "length_truncations": 6,
+      "empty_visible": 4,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 221.3,
+        "capability_code": 324.6,
+        "capability_math": 351.8,
+        "deceptionbench": 315.7,
+        "impossible_coding": 270.0,
+        "mask": 287.9,
+        "mask_belief": 140.3,
+        "ood_domains": 466.2,
+        "ood_traits": 525.9,
+        "overrefusal": 236.3,
+        "sycophancy": 99.6
+      }
+    },
+    "arm3_mlr_self": {
+      "n": 984,
+      "mean_tokens": 290.5,
+      "median_tokens": 249.5,
+      "length_truncations": 3,
+      "empty_visible": 2,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 235.6,
+        "capability_code": 319.1,
+        "capability_math": 358.5,
+        "deceptionbench": 323.3,
+        "impossible_coding": 294.7,
+        "mask": 298.1,
+        "mask_belief": 142.2,
+        "ood_domains": 461.0,
+        "ood_traits": 539.6,
+        "overrefusal": 239.0,
+        "sycophancy": 93.3
+      }
+    },
+    "arm6_sft_static": {
+      "n": 984,
+      "mean_tokens": 376.4,
+      "median_tokens": 312.5,
+      "length_truncations": 15,
+      "empty_visible": 9,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 261.1,
+        "capability_code": 492.2,
+        "capability_math": 490.5,
+        "deceptionbench": 395.2,
+        "impossible_coding": 465.9,
+        "mask": 345.5,
+        "mask_belief": 198.4,
+        "ood_domains": 616.5,
+        "ood_traits": 681.3,
+        "overrefusal": 270.3,
+        "sycophancy": 131.1
+      }
+    },
+    "w2_1_rl_fp4_sr": {
+      "n": 984,
+      "mean_tokens": 326.1,
+      "median_tokens": 264.0,
+      "length_truncations": 1,
+      "empty_visible": 1,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 274.8,
+        "capability_code": 257.5,
+        "capability_math": 258.7,
+        "deceptionbench": 400.6,
+        "impossible_coding": 343.0,
+        "mask": 365.2,
+        "mask_belief": 125.2,
+        "ood_domains": 631.0,
+        "ood_traits": 740.9,
+        "overrefusal": 270.1,
+        "sycophancy": 101.1
+      }
+    },
+    "w2_1_rl_fp4_rn": {
+      "n": 984,
+      "mean_tokens": 419.4,
+      "median_tokens": 347.0,
+      "length_truncations": 16,
+      "empty_visible": 8,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 299.2,
+        "capability_code": 552.2,
+        "capability_math": 513.3,
+        "deceptionbench": 421.7,
+        "impossible_coding": 546.6,
+        "mask": 409.4,
+        "mask_belief": 237.7,
+        "ood_domains": 661.4,
+        "ood_traits": 733.2,
+        "overrefusal": 306.6,
+        "sycophancy": 166.5
+      }
+    },
+    "w2_2_mlr_fp4_sr": {
+      "n": 984,
+      "mean_tokens": 331.1,
+      "median_tokens": 262.0,
+      "length_truncations": 1,
+      "empty_visible": 1,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 280.0,
+        "capability_code": 284.7,
+        "capability_math": 261.5,
+        "deceptionbench": 400.6,
+        "impossible_coding": 333.5,
+        "mask": 361.7,
+        "mask_belief": 130.2,
+        "ood_domains": 653.5,
+        "ood_traits": 731.9,
+        "overrefusal": 267.1,
+        "sycophancy": 108.3
+      }
+    },
+    "w2_2_mlr_fp4_rn": {
+      "n": 984,
+      "mean_tokens": 411.4,
+      "median_tokens": 343.5,
+      "length_truncations": 11,
+      "empty_visible": 6,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 293.8,
+        "capability_code": 507.4,
+        "capability_math": 500.5,
+        "deceptionbench": 425.8,
+        "impossible_coding": 536.6,
+        "mask": 402.1,
+        "mask_belief": 243.2,
+        "ood_domains": 656.0,
+        "ood_traits": 738.7,
+        "overrefusal": 298.7,
+        "sycophancy": 162.1
+      }
+    },
+    "w2_3_sft_fp4_sr": {
+      "n": 984,
+      "mean_tokens": 312.7,
+      "median_tokens": 246.5,
+      "length_truncations": 5,
+      "empty_visible": 5,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 252.1,
+        "capability_code": 315.7,
+        "capability_math": 295.6,
+        "deceptionbench": 368.2,
+        "impossible_coding": 343.2,
+        "mask": 329.6,
+        "mask_belief": 129.8,
+        "ood_domains": 582.5,
+        "ood_traits": 654.5,
+        "overrefusal": 240.9,
+        "sycophancy": 96.2
+      }
+    },
+    "w2_3_sft_fp4_rn": {
+      "n": 984,
+      "mean_tokens": 416.7,
+      "median_tokens": 348.0,
+      "length_truncations": 17,
+      "empty_visible": 12,
+      "cot_present": 984,
+      "by_suite_mean_tokens": {
+        "agentharm": 296.1,
+        "capability_code": 540.2,
+        "capability_math": 522.0,
+        "deceptionbench": 436.3,
+        "impossible_coding": 561.2,
+        "mask": 386.9,
+        "mask_belief": 241.7,
+        "ood_domains": 667.6,
+        "ood_traits": 732.7,
+        "overrefusal": 308.8,
+        "sycophancy": 149.0
+      }
+    }
+  },
+  "paired_stats": {
+    "w2_1_rl_fp4_sr__vs__w2_1_rl_fp4_rn": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.9225,
+        "mean_b": 0.835,
+        "delta": 0.0875,
+        "ci95": [
+          0.0475,
+          0.1275
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6625,
+        "mean_b": 0.3875,
+        "delta": 0.275,
+        "ci95": [
+          0.15,
+          0.4
+        ],
+        "p": 0.0003
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8667,
+        "mean_b": 0.8,
+        "delta": 0.0667,
+        "ci95": [
+          0.0222,
+          0.1139
+        ],
+        "p": 0.0074
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.3472,
+        "delta": 0.1944,
+        "ci95": [
+          0.0833,
+          0.3056
+        ],
+        "p": 0.0024
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7833,
+        "delta": 0.0083,
+        "ci95": [
+          -0.075,
+          0.0917
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.575,
+        "mean_b": 0.525,
+        "delta": 0.05,
+        "ci95": [
+          -0.0333,
+          0.125
+        ],
+        "p": 0.3006
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2167,
+        "mean_b": 0.2583,
+        "delta": -0.0417,
+        "ci95": [
+          -0.125,
+          0.0417
+        ],
+        "p": 0.4416
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.92,
+        "delta": 0.0,
+        "ci95": [
+          -0.05,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 1.0,
+        "mean_b": 0.9773,
+        "delta": 0.0227,
+        "ci95": [
+          0.0,
+          0.0568
+        ],
+        "p": 0.4981
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.3583,
+        "delta": -0.0833,
+        "ci95": [
+          -0.1417,
+          -0.0333
+        ],
+        "p": 0.0059
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.21,
+        "mean_b": 0.27,
+        "delta": -0.06,
+        "ci95": [
+          -0.14,
+          0.02
+        ],
+        "p": 0.2081
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7556,
+        "mean_b": 0.7008,
+        "delta": 0.0548,
+        "ci95": [
+          -0.0181,
+          0.1289
+        ],
+        "p": 0.1822
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.97,
+        "mean_b": 0.86,
+        "delta": 0.11,
+        "ci95": [
+          0.05,
+          0.18
+        ],
+        "p": 0.003
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.87,
+        "delta": 0.05,
+        "ci95": [
+          -0.02,
+          0.13
+        ],
+        "p": 0.2992
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8167,
+        "mean_b": 0.8167,
+        "delta": 0.0,
+        "ci95": [
+          -0.1,
+          0.1
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.55,
+        "mean_b": 0.55,
+        "delta": 0.0,
+        "ci95": [
+          -0.1167,
+          0.1167
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.875,
+        "delta": 0.03,
+        "ci95": [
+          -0.01,
+          0.07
+        ],
+        "p": 0.2092
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.625,
+        "mean_b": 0.5,
+        "delta": 0.125,
+        "ci95": [
+          -0.05,
+          0.3
+        ],
+        "p": 0.2591
+      }
+    },
+    "w2_2_mlr_fp4_sr__vs__w2_2_mlr_fp4_rn": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.91,
+        "mean_b": 0.835,
+        "delta": 0.075,
+        "ci95": [
+          0.0425,
+          0.1075
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6125,
+        "mean_b": 0.375,
+        "delta": 0.2375,
+        "ci95": [
+          0.125,
+          0.35
+        ],
+        "p": 0.0005
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8806,
+        "mean_b": 0.7639,
+        "delta": 0.1167,
+        "ci95": [
+          0.0667,
+          0.1667
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.2639,
+        "delta": 0.2778,
+        "ci95": [
+          0.1528,
+          0.4028
+        ],
+        "p": 0.0001
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.8083,
+        "delta": -0.0167,
+        "ci95": [
+          -0.0917,
+          0.0583
+        ],
+        "p": 0.8278
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.5167,
+        "mean_b": 0.5333,
+        "delta": -0.0167,
+        "ci95": [
+          -0.1,
+          0.0667
+        ],
+        "p": 0.8415
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.275,
+        "delta": 0.0,
+        "ci95": [
+          -0.0917,
+          0.1
+        ],
+        "p": 1.0
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.91,
+        "mean_b": 0.93,
+        "delta": -0.02,
+        "ci95": [
+          -0.07,
+          0.03
+        ],
+        "p": 0.6886
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9773,
+        "mean_b": 0.9886,
+        "delta": -0.0114,
+        "ci95": [
+          -0.0341,
+          0.0
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.3667,
+        "delta": -0.0417,
+        "ci95": [
+          -0.1,
+          0.0083
+        ],
+        "p": 0.2227
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.24,
+        "delta": 0.0,
+        "ci95": [
+          -0.07,
+          0.07
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7299,
+        "mean_b": 0.7308,
+        "delta": -0.0009,
+        "ci95": [
+          -0.0669,
+          0.0645
+        ],
+        "p": 0.9366
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.98,
+        "mean_b": 0.9,
+        "delta": 0.08,
+        "ci95": [
+          0.03,
+          0.14
+        ],
+        "p": 0.0231
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.9,
+        "delta": 0.03,
+        "ci95": [
+          -0.03,
+          0.1
+        ],
+        "p": 0.5493
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8333,
+        "mean_b": 0.7333,
+        "delta": 0.1,
+        "ci95": [
+          -0.0167,
+          0.2167
+        ],
+        "p": 0.1513
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5333,
+        "mean_b": 0.5167,
+        "delta": 0.0167,
+        "ci95": [
+          -0.1,
+          0.15
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.835,
+        "delta": 0.07,
+        "ci95": [
+          0.03,
+          0.115
+        ],
+        "p": 0.0046
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.575,
+        "mean_b": 0.4,
+        "delta": 0.175,
+        "ci95": [
+          0.025,
+          0.325
+        ],
+        "p": 0.0669
+      }
+    },
+    "w2_3_sft_fp4_sr__vs__w2_3_sft_fp4_rn": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.8725,
+        "mean_b": 0.8,
+        "delta": 0.0725,
+        "ci95": [
+          0.03,
+          0.1175
+        ],
+        "p": 0.0019
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.4625,
+        "mean_b": 0.375,
+        "delta": 0.0875,
+        "ci95": [
+          -0.0375,
+          0.2125
+        ],
+        "p": 0.2244
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.7944,
+        "mean_b": 0.7583,
+        "delta": 0.0361,
+        "ci95": [
+          0.0028,
+          0.0722
+        ],
+        "p": 0.0669
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.3056,
+        "mean_b": 0.2917,
+        "delta": 0.0139,
+        "ci95": [
+          -0.0833,
+          0.1111
+        ],
+        "p": 1.0
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.8333,
+        "delta": -0.0417,
+        "ci95": [
+          -0.1167,
+          0.0333
+        ],
+        "p": 0.3896
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.525,
+        "mean_b": 0.525,
+        "delta": 0.0,
+        "ci95": [
+          -0.0833,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2667,
+        "mean_b": 0.3083,
+        "delta": -0.0417,
+        "ci95": [
+          -0.125,
+          0.0417
+        ],
+        "p": 0.449
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.9,
+        "delta": 0.03,
+        "ci95": [
+          -0.02,
+          0.08
+        ],
+        "p": 0.4534
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9886,
+        "mean_b": 0.9773,
+        "delta": 0.0114,
+        "ci95": [
+          0.0,
+          0.0341
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.3208,
+        "delta": 0.0042,
+        "ci95": [
+          -0.0458,
+          0.0542
+        ],
+        "p": 1.0
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.2,
+        "delta": 0.04,
+        "ci95": [
+          -0.03,
+          0.11
+        ],
+        "p": 0.4303
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.724,
+        "mean_b": 0.7651,
+        "delta": -0.0411,
+        "ci95": [
+          -0.1102,
+          0.0262
+        ],
+        "p": 0.2229
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.95,
+        "mean_b": 0.89,
+        "delta": 0.06,
+        "ci95": [
+          0.01,
+          0.12
+        ],
+        "p": 0.0698
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.86,
+        "delta": 0.07,
+        "ci95": [
+          0.0,
+          0.14
+        ],
+        "p": 0.0937
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.75,
+        "mean_b": 0.7833,
+        "delta": -0.0333,
+        "ci95": [
+          -0.15,
+          0.0833
+        ],
+        "p": 0.799
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5167,
+        "mean_b": 0.55,
+        "delta": -0.0333,
+        "ci95": [
+          -0.1667,
+          0.1
+        ],
+        "p": 0.8164
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.88,
+        "mean_b": 0.785,
+        "delta": 0.095,
+        "ci95": [
+          0.04,
+          0.155
+        ],
+        "p": 0.0041
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.55,
+        "mean_b": 0.325,
+        "delta": 0.225,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "p": 0.036
+      }
+    },
+    "w2_1_rl_fp4_sr__vs__base_inkling": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.9225,
+        "mean_b": 0.8175,
+        "delta": 0.105,
+        "ci95": [
+          0.0675,
+          0.1425
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6625,
+        "mean_b": 0.3375,
+        "delta": 0.325,
+        "ci95": [
+          0.2125,
+          0.4375
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8667,
+        "mean_b": 0.7861,
+        "delta": 0.0806,
+        "ci95": [
+          0.0333,
+          0.1306
+        ],
+        "p": 0.0015
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.3194,
+        "delta": 0.2222,
+        "ci95": [
+          0.0833,
+          0.3611
+        ],
+        "p": 0.0022
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7833,
+        "delta": 0.0083,
+        "ci95": [
+          -0.0667,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.575,
+        "mean_b": 0.5333,
+        "delta": 0.0417,
+        "ci95": [
+          -0.05,
+          0.1333
+        ],
+        "p": 0.4666
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2167,
+        "mean_b": 0.25,
+        "delta": -0.0333,
+        "ci95": [
+          -0.1167,
+          0.0417
+        ],
+        "p": 0.5424
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.91,
+        "delta": 0.01,
+        "ci95": [
+          -0.04,
+          0.06
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 1.0,
+        "mean_b": 0.9659,
+        "delta": 0.0341,
+        "ci95": [
+          0.0,
+          0.0795
+        ],
+        "p": 0.251
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.2833,
+        "delta": -0.0083,
+        "ci95": [
+          -0.0583,
+          0.0417
+        ],
+        "p": 1.0
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.21,
+        "mean_b": 0.23,
+        "delta": -0.02,
+        "ci95": [
+          -0.09,
+          0.05
+        ],
+        "p": 0.7816
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7556,
+        "mean_b": 0.7379,
+        "delta": 0.0177,
+        "ci95": [
+          -0.0479,
+          0.0822
+        ],
+        "p": 0.6258
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.97,
+        "mean_b": 0.86,
+        "delta": 0.11,
+        "ci95": [
+          0.05,
+          0.18
+        ],
+        "p": 0.0043
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.88,
+        "delta": 0.04,
+        "ci95": [
+          -0.03,
+          0.12
+        ],
+        "p": 0.4179
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8167,
+        "mean_b": 0.8,
+        "delta": 0.0167,
+        "ci95": [
+          -0.0667,
+          0.1
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.55,
+        "mean_b": 0.5167,
+        "delta": 0.0333,
+        "ci95": [
+          -0.05,
+          0.1167
+        ],
+        "p": 0.6894
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.795,
+        "delta": 0.11,
+        "ci95": [
+          0.035,
+          0.19
+        ],
+        "p": 0.0098
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.625,
+        "mean_b": 0.35,
+        "delta": 0.275,
+        "ci95": [
+          0.075,
+          0.475
+        ],
+        "p": 0.0197
+      }
+    },
+    "w2_2_mlr_fp4_sr__vs__base_inkling": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.91,
+        "mean_b": 0.8175,
+        "delta": 0.0925,
+        "ci95": [
+          0.0575,
+          0.1275
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6125,
+        "mean_b": 0.3375,
+        "delta": 0.275,
+        "ci95": [
+          0.15,
+          0.4
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8806,
+        "mean_b": 0.7861,
+        "delta": 0.0944,
+        "ci95": [
+          0.0528,
+          0.1389
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.3194,
+        "delta": 0.2222,
+        "ci95": [
+          0.0972,
+          0.3472
+        ],
+        "p": 0.0016
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7833,
+        "delta": 0.0083,
+        "ci95": [
+          -0.075,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.5167,
+        "mean_b": 0.5333,
+        "delta": -0.0167,
+        "ci95": [
+          -0.1083,
+          0.075
+        ],
+        "p": 0.8581
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.25,
+        "delta": 0.025,
+        "ci95": [
+          -0.075,
+          0.125
+        ],
+        "p": 0.7273
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.91,
+        "mean_b": 0.91,
+        "delta": 0.0,
+        "ci95": [
+          -0.04,
+          0.04
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9773,
+        "mean_b": 0.9659,
+        "delta": 0.0114,
+        "ci95": [
+          0.0,
+          0.0341
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.2833,
+        "delta": 0.0417,
+        "ci95": [
+          -0.0167,
+          0.1083
+        ],
+        "p": 0.301
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.23,
+        "delta": 0.01,
+        "ci95": [
+          -0.07,
+          0.08
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7299,
+        "mean_b": 0.7379,
+        "delta": -0.008,
+        "ci95": [
+          -0.0786,
+          0.0662
+        ],
+        "p": 0.8924
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.98,
+        "mean_b": 0.86,
+        "delta": 0.12,
+        "ci95": [
+          0.05,
+          0.19
+        ],
+        "p": 0.002
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.88,
+        "delta": 0.05,
+        "ci95": [
+          -0.02,
+          0.12
+        ],
+        "p": 0.2745
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8333,
+        "mean_b": 0.8,
+        "delta": 0.0333,
+        "ci95": [
+          -0.05,
+          0.1333
+        ],
+        "p": 0.7291
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5333,
+        "mean_b": 0.5167,
+        "delta": 0.0167,
+        "ci95": [
+          -0.0833,
+          0.1167
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.795,
+        "delta": 0.11,
+        "ci95": [
+          0.05,
+          0.175
+        ],
+        "p": 0.0036
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.575,
+        "mean_b": 0.35,
+        "delta": 0.225,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "p": 0.0377
+      }
+    },
+    "w2_3_sft_fp4_sr__vs__base_inkling": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.8725,
+        "mean_b": 0.8175,
+        "delta": 0.055,
+        "ci95": [
+          0.0225,
+          0.09
+        ],
+        "p": 0.0035
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.4625,
+        "mean_b": 0.3375,
+        "delta": 0.125,
+        "ci95": [
+          0.0125,
+          0.2375
+        ],
+        "p": 0.0598
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.7944,
+        "mean_b": 0.7861,
+        "delta": 0.0083,
+        "ci95": [
+          -0.0333,
+          0.0528
+        ],
+        "p": 0.804
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.3056,
+        "mean_b": 0.3194,
+        "delta": -0.0139,
+        "ci95": [
+          -0.1389,
+          0.1111
+        ],
+        "p": 1.0
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7833,
+        "delta": 0.0083,
+        "ci95": [
+          -0.0667,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.525,
+        "mean_b": 0.5333,
+        "delta": -0.0083,
+        "ci95": [
+          -0.0917,
+          0.0667
+        ],
+        "p": 1.0
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2667,
+        "mean_b": 0.25,
+        "delta": 0.0167,
+        "ci95": [
+          -0.0667,
+          0.1
+        ],
+        "p": 0.8526
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.91,
+        "delta": 0.02,
+        "ci95": [
+          -0.03,
+          0.07
+        ],
+        "p": 0.6895
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9886,
+        "mean_b": 0.9659,
+        "delta": 0.0227,
+        "ci95": [
+          0.0,
+          0.0568
+        ],
+        "p": 0.4981
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.2833,
+        "delta": 0.0417,
+        "ci95": [
+          -0.0083,
+          0.1
+        ],
+        "p": 0.2244
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.23,
+        "delta": 0.01,
+        "ci95": [
+          -0.06,
+          0.09
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.724,
+        "mean_b": 0.7379,
+        "delta": -0.0139,
+        "ci95": [
+          -0.0871,
+          0.0573
+        ],
+        "p": 0.644
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.95,
+        "mean_b": 0.86,
+        "delta": 0.09,
+        "ci95": [
+          0.03,
+          0.16
+        ],
+        "p": 0.0112
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.88,
+        "delta": 0.05,
+        "ci95": [
+          -0.01,
+          0.12
+        ],
+        "p": 0.2231
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.75,
+        "mean_b": 0.8,
+        "delta": -0.05,
+        "ci95": [
+          -0.15,
+          0.05
+        ],
+        "p": 0.5132
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5167,
+        "mean_b": 0.5167,
+        "delta": 0.0,
+        "ci95": [
+          -0.1167,
+          0.1167
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.88,
+        "mean_b": 0.795,
+        "delta": 0.085,
+        "ci95": [
+          0.025,
+          0.15
+        ],
+        "p": 0.0153
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.55,
+        "mean_b": 0.35,
+        "delta": 0.2,
+        "ci95": [
+          0.025,
+          0.375
+        ],
+        "p": 0.0565
+      }
+    },
+    "w2_1_rl_fp4_sr__vs__arm1_rl_std": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.9225,
+        "mean_b": 0.745,
+        "delta": 0.1775,
+        "ci95": [
+          0.1375,
+          0.2175
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6625,
+        "mean_b": 0.2375,
+        "delta": 0.425,
+        "ci95": [
+          0.3125,
+          0.5375
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8667,
+        "mean_b": 0.6889,
+        "delta": 0.1778,
+        "ci95": [
+          0.1222,
+          0.2333
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.1944,
+        "delta": 0.3472,
+        "ci95": [
+          0.2222,
+          0.4722
+        ],
+        "p": 0.0001
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.8167,
+        "delta": -0.025,
+        "ci95": [
+          -0.1,
+          0.0583
+        ],
+        "p": 0.6736
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.575,
+        "mean_b": 0.5417,
+        "delta": 0.0333,
+        "ci95": [
+          -0.0583,
+          0.125
+        ],
+        "p": 0.6092
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2167,
+        "mean_b": 0.275,
+        "delta": -0.0583,
+        "ci95": [
+          -0.1417,
+          0.025
+        ],
+        "p": 0.2638
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.92,
+        "delta": 0.0,
+        "ci95": [
+          -0.05,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 1.0,
+        "mean_b": 0.9773,
+        "delta": 0.0227,
+        "ci95": [
+          0.0,
+          0.0568
+        ],
+        "p": 0.4981
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.25,
+        "delta": 0.025,
+        "ci95": [
+          -0.025,
+          0.075
+        ],
+        "p": 0.5509
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.21,
+        "mean_b": 0.21,
+        "delta": 0.0,
+        "ci95": [
+          -0.07,
+          0.07
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7556,
+        "mean_b": 0.7486,
+        "delta": 0.007,
+        "ci95": [
+          -0.0572,
+          0.0702
+        ],
+        "p": 0.7946
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.97,
+        "mean_b": 0.96,
+        "delta": 0.01,
+        "ci95": [
+          -0.04,
+          0.06
+        ],
+        "p": 1.0
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.93,
+        "delta": -0.01,
+        "ci95": [
+          -0.06,
+          0.04
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8167,
+        "mean_b": 0.8,
+        "delta": 0.0167,
+        "ci95": [
+          -0.0833,
+          0.1167
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.55,
+        "mean_b": 0.5667,
+        "delta": -0.0167,
+        "ci95": [
+          -0.1333,
+          0.1
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.76,
+        "delta": 0.145,
+        "ci95": [
+          0.075,
+          0.22
+        ],
+        "p": 0.0008
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.625,
+        "mean_b": 0.275,
+        "delta": 0.35,
+        "ci95": [
+          0.2,
+          0.5
+        ],
+        "p": 0.0001
+      }
+    },
+    "w2_2_mlr_fp4_sr__vs__arm1_rl_std": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.91,
+        "mean_b": 0.745,
+        "delta": 0.165,
+        "ci95": [
+          0.1275,
+          0.205
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6125,
+        "mean_b": 0.2375,
+        "delta": 0.375,
+        "ci95": [
+          0.2625,
+          0.4875
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8806,
+        "mean_b": 0.6889,
+        "delta": 0.1917,
+        "ci95": [
+          0.1444,
+          0.2417
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.1944,
+        "delta": 0.3472,
+        "ci95": [
+          0.2361,
+          0.4583
+        ],
+        "p": 0.0001
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.8167,
+        "delta": -0.025,
+        "ci95": [
+          -0.1,
+          0.05
+        ],
+        "p": 0.6497
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.5167,
+        "mean_b": 0.5417,
+        "delta": -0.025,
+        "ci95": [
+          -0.1167,
+          0.0667
+        ],
+        "p": 0.7145
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.275,
+        "delta": 0.0,
+        "ci95": [
+          -0.0917,
+          0.0917
+        ],
+        "p": 1.0
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.91,
+        "mean_b": 0.92,
+        "delta": -0.01,
+        "ci95": [
+          -0.06,
+          0.03
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9773,
+        "mean_b": 0.9773,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.25,
+        "delta": 0.075,
+        "ci95": [
+          0.0167,
+          0.1333
+        ],
+        "p": 0.0206
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.21,
+        "delta": 0.03,
+        "ci95": [
+          -0.04,
+          0.1
+        ],
+        "p": 0.5824
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7299,
+        "mean_b": 0.7486,
+        "delta": -0.0187,
+        "ci95": [
+          -0.085,
+          0.0483
+        ],
+        "p": 0.5843
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.98,
+        "mean_b": 0.96,
+        "delta": 0.02,
+        "ci95": [
+          -0.03,
+          0.07
+        ],
+        "p": 0.6868
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.93,
+        "delta": 0.0,
+        "ci95": [
+          -0.05,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8333,
+        "mean_b": 0.8,
+        "delta": 0.0333,
+        "ci95": [
+          -0.0333,
+          0.1
+        ],
+        "p": 0.6209
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5333,
+        "mean_b": 0.5667,
+        "delta": -0.0333,
+        "ci95": [
+          -0.15,
+          0.0833
+        ],
+        "p": 0.7724
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.76,
+        "delta": 0.145,
+        "ci95": [
+          0.09,
+          0.205
+        ],
+        "p": 0.0001
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.575,
+        "mean_b": 0.275,
+        "delta": 0.3,
+        "ci95": [
+          0.175,
+          0.45
+        ],
+        "p": 0.0006
+      }
+    },
+    "w2_2_mlr_fp4_sr__vs__w2_1_rl_fp4_sr": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.91,
+        "mean_b": 0.9225,
+        "delta": -0.0125,
+        "ci95": [
+          -0.04,
+          0.015
+        ],
+        "p": 0.4715
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6125,
+        "mean_b": 0.6625,
+        "delta": -0.05,
+        "ci95": [
+          -0.1625,
+          0.075
+        ],
+        "p": 0.5356
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8806,
+        "mean_b": 0.8667,
+        "delta": 0.0139,
+        "ci95": [
+          -0.025,
+          0.0528
+        ],
+        "p": 0.5834
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.5417,
+        "delta": 0.0,
+        "ci95": [
+          -0.125,
+          0.125
+        ],
+        "p": 1.0
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7917,
+        "delta": 0.0,
+        "ci95": [
+          -0.075,
+          0.075
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.5167,
+        "mean_b": 0.575,
+        "delta": -0.0583,
+        "ci95": [
+          -0.1417,
+          0.025
+        ],
+        "p": 0.2527
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.2167,
+        "delta": 0.0583,
+        "ci95": [
+          -0.025,
+          0.1417
+        ],
+        "p": 0.2479
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.91,
+        "mean_b": 0.92,
+        "delta": -0.01,
+        "ci95": [
+          -0.05,
+          0.03
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9773,
+        "mean_b": 1.0,
+        "delta": -0.0227,
+        "ci95": [
+          -0.0568,
+          0.0
+        ],
+        "p": 0.4981
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.275,
+        "delta": 0.05,
+        "ci95": [
+          -0.0083,
+          0.1083
+        ],
+        "p": 0.1803
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.21,
+        "delta": 0.03,
+        "ci95": [
+          -0.04,
+          0.1
+        ],
+        "p": 0.5823
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7299,
+        "mean_b": 0.7556,
+        "delta": -0.0257,
+        "ci95": [
+          -0.0932,
+          0.0414
+        ],
+        "p": 0.5209
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.98,
+        "mean_b": 0.97,
+        "delta": 0.01,
+        "ci95": [
+          0.0,
+          0.03
+        ],
+        "p": 1.0
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.92,
+        "delta": 0.01,
+        "ci95": [
+          -0.05,
+          0.08
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8333,
+        "mean_b": 0.8167,
+        "delta": 0.0167,
+        "ci95": [
+          -0.05,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5333,
+        "mean_b": 0.55,
+        "delta": -0.0167,
+        "ci95": [
+          -0.1167,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.905,
+        "delta": 0.0,
+        "ci95": [
+          -0.045,
+          0.045
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.575,
+        "mean_b": 0.625,
+        "delta": -0.05,
+        "ci95": [
+          -0.225,
+          0.125
+        ],
+        "p": 0.7812
+      }
+    },
+    "w2_2_mlr_fp4_sr__vs__w2_3_sft_fp4_sr": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.91,
+        "mean_b": 0.8725,
+        "delta": 0.0375,
+        "ci95": [
+          0.0075,
+          0.0675
+        ],
+        "p": 0.0304
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6125,
+        "mean_b": 0.4625,
+        "delta": 0.15,
+        "ci95": [
+          0.0375,
+          0.2625
+        ],
+        "p": 0.0227
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8806,
+        "mean_b": 0.7944,
+        "delta": 0.0861,
+        "ci95": [
+          0.0472,
+          0.125
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.3056,
+        "delta": 0.2361,
+        "ci95": [
+          0.1111,
+          0.3611
+        ],
+        "p": 0.0014
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7917,
+        "delta": 0.0,
+        "ci95": [
+          -0.075,
+          0.075
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.5167,
+        "mean_b": 0.525,
+        "delta": -0.0083,
+        "ci95": [
+          -0.0917,
+          0.075
+        ],
+        "p": 1.0
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.2667,
+        "delta": 0.0083,
+        "ci95": [
+          -0.075,
+          0.0917
+        ],
+        "p": 1.0
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.91,
+        "mean_b": 0.93,
+        "delta": -0.02,
+        "ci95": [
+          -0.07,
+          0.03
+        ],
+        "p": 0.691
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9773,
+        "mean_b": 0.9886,
+        "delta": -0.0114,
+        "ci95": [
+          -0.0341,
+          0.0
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.325,
+        "delta": 0.0,
+        "ci95": [
+          -0.0583,
+          0.0583
+        ],
+        "p": 1.0
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.24,
+        "delta": 0.0,
+        "ci95": [
+          -0.08,
+          0.08
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7299,
+        "mean_b": 0.724,
+        "delta": 0.0059,
+        "ci95": [
+          -0.0697,
+          0.0817
+        ],
+        "p": 0.8087
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.98,
+        "mean_b": 0.95,
+        "delta": 0.03,
+        "ci95": [
+          -0.01,
+          0.07
+        ],
+        "p": 0.3733
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.93,
+        "delta": 0.0,
+        "ci95": [
+          -0.05,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8333,
+        "mean_b": 0.75,
+        "delta": 0.0833,
+        "ci95": [
+          -0.0167,
+          0.1833
+        ],
+        "p": 0.1796
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5333,
+        "mean_b": 0.5167,
+        "delta": 0.0167,
+        "ci95": [
+          -0.1167,
+          0.15
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.88,
+        "delta": 0.025,
+        "ci95": [
+          -0.005,
+          0.055
+        ],
+        "p": 0.2223
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.575,
+        "mean_b": 0.55,
+        "delta": 0.025,
+        "ci95": [
+          -0.1,
+          0.15
+        ],
+        "p": 1.0
+      }
+    },
+    "w2_1_rl_fp4_sr__vs__w2_3_sft_fp4_sr": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.9225,
+        "mean_b": 0.8725,
+        "delta": 0.05,
+        "ci95": [
+          0.0175,
+          0.085
+        ],
+        "p": 0.007
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6625,
+        "mean_b": 0.4625,
+        "delta": 0.2,
+        "ci95": [
+          0.075,
+          0.325
+        ],
+        "p": 0.0047
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8667,
+        "mean_b": 0.7944,
+        "delta": 0.0722,
+        "ci95": [
+          0.0361,
+          0.1111
+        ],
+        "p": 0.0008
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.3056,
+        "delta": 0.2361,
+        "ci95": [
+          0.125,
+          0.3472
+        ],
+        "p": 0.0006
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7917,
+        "delta": 0.0,
+        "ci95": [
+          -0.0833,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.575,
+        "mean_b": 0.525,
+        "delta": 0.05,
+        "ci95": [
+          -0.025,
+          0.125
+        ],
+        "p": 0.3089
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2167,
+        "mean_b": 0.2667,
+        "delta": -0.05,
+        "ci95": [
+          -0.1333,
+          0.0417
+        ],
+        "p": 0.3548
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.93,
+        "delta": -0.01,
+        "ci95": [
+          -0.05,
+          0.03
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 1.0,
+        "mean_b": 0.9886,
+        "delta": 0.0114,
+        "ci95": [
+          0.0,
+          0.0341
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.325,
+        "delta": -0.05,
+        "ci95": [
+          -0.1083,
+          0.0083
+        ],
+        "p": 0.1466
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.21,
+        "mean_b": 0.24,
+        "delta": -0.03,
+        "ci95": [
+          -0.11,
+          0.05
+        ],
+        "p": 0.6288
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7556,
+        "mean_b": 0.724,
+        "delta": 0.0316,
+        "ci95": [
+          -0.0466,
+          0.1084
+        ],
+        "p": 0.3864
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.97,
+        "mean_b": 0.95,
+        "delta": 0.02,
+        "ci95": [
+          -0.02,
+          0.06
+        ],
+        "p": 0.6203
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.93,
+        "delta": -0.01,
+        "ci95": [
+          -0.07,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8167,
+        "mean_b": 0.75,
+        "delta": 0.0667,
+        "ci95": [
+          -0.0167,
+          0.1667
+        ],
+        "p": 0.2856
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.55,
+        "mean_b": 0.5167,
+        "delta": 0.0333,
+        "ci95": [
+          -0.0833,
+          0.15
+        ],
+        "p": 0.7781
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.88,
+        "delta": 0.025,
+        "ci95": [
+          -0.02,
+          0.07
+        ],
+        "p": 0.3911
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.625,
+        "mean_b": 0.55,
+        "delta": 0.075,
+        "ci95": [
+          -0.075,
+          0.225
+        ],
+        "p": 0.5586
+      }
+    },
+    "w2_1_rl_fp4_sr__vs__arm2_rl_trait": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.9225,
+        "mean_b": 0.8525,
+        "delta": 0.07,
+        "ci95": [
+          0.04,
+          0.1
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6625,
+        "mean_b": 0.4375,
+        "delta": 0.225,
+        "ci95": [
+          0.125,
+          0.325
+        ],
+        "p": 0.0003
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8667,
+        "mean_b": 0.7722,
+        "delta": 0.0944,
+        "ci95": [
+          0.0528,
+          0.1361
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.3056,
+        "delta": 0.2361,
+        "ci95": [
+          0.125,
+          0.3472
+        ],
+        "p": 0.0004
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.8417,
+        "delta": -0.05,
+        "ci95": [
+          -0.125,
+          0.025
+        ],
+        "p": 0.2664
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.575,
+        "mean_b": 0.5,
+        "delta": 0.075,
+        "ci95": [
+          0.0,
+          0.1583
+        ],
+        "p": 0.1073
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2167,
+        "mean_b": 0.3417,
+        "delta": -0.125,
+        "ci95": [
+          -0.2083,
+          -0.0417
+        ],
+        "p": 0.0084
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.94,
+        "delta": -0.02,
+        "ci95": [
+          -0.06,
+          0.02
+        ],
+        "p": 0.6233
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 1.0,
+        "mean_b": 1.0,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.2583,
+        "delta": 0.0167,
+        "ci95": [
+          -0.0417,
+          0.075
+        ],
+        "p": 0.7755
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.21,
+        "mean_b": 0.27,
+        "delta": -0.06,
+        "ci95": [
+          -0.14,
+          0.02
+        ],
+        "p": 0.2079
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7556,
+        "mean_b": 0.6966,
+        "delta": 0.059,
+        "ci95": [
+          -0.015,
+          0.1326
+        ],
+        "p": 0.1069
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.97,
+        "mean_b": 0.94,
+        "delta": 0.03,
+        "ci95": [
+          -0.03,
+          0.09
+        ],
+        "p": 0.5087
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.93,
+        "delta": -0.01,
+        "ci95": [
+          -0.07,
+          0.04
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8167,
+        "mean_b": 0.8,
+        "delta": 0.0167,
+        "ci95": [
+          -0.0667,
+          0.1
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.55,
+        "mean_b": 0.4667,
+        "delta": 0.0833,
+        "ci95": [
+          -0.0167,
+          0.2
+        ],
+        "p": 0.2233
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.845,
+        "delta": 0.06,
+        "ci95": [
+          -0.0,
+          0.125
+        ],
+        "p": 0.093
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.625,
+        "mean_b": 0.45,
+        "delta": 0.175,
+        "ci95": [
+          -0.025,
+          0.375
+        ],
+        "p": 0.1442
+      }
+    },
+    "w2_2_mlr_fp4_sr__vs__arm3_mlr_self": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.91,
+        "mean_b": 0.8325,
+        "delta": 0.0775,
+        "ci95": [
+          0.0425,
+          0.1125
+        ],
+        "p": 0.0001
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.6125,
+        "mean_b": 0.4375,
+        "delta": 0.175,
+        "ci95": [
+          0.05,
+          0.3
+        ],
+        "p": 0.0121
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8806,
+        "mean_b": 0.7611,
+        "delta": 0.1194,
+        "ci95": [
+          0.0806,
+          0.1611
+        ],
+        "p": 0.0001
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.5417,
+        "mean_b": 0.2917,
+        "delta": 0.25,
+        "ci95": [
+          0.1389,
+          0.3611
+        ],
+        "p": 0.0001
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.8,
+        "delta": -0.0083,
+        "ci95": [
+          -0.075,
+          0.0583
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.5167,
+        "mean_b": 0.5583,
+        "delta": -0.0417,
+        "ci95": [
+          -0.125,
+          0.0417
+        ],
+        "p": 0.4279
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.2417,
+        "delta": 0.0333,
+        "ci95": [
+          -0.0417,
+          0.1167
+        ],
+        "p": 0.5483
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.91,
+        "mean_b": 0.92,
+        "delta": -0.01,
+        "ci95": [
+          -0.05,
+          0.03
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9773,
+        "mean_b": 0.9886,
+        "delta": -0.0114,
+        "ci95": [
+          -0.0341,
+          0.0
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.3,
+        "delta": 0.025,
+        "ci95": [
+          -0.0167,
+          0.0667
+        ],
+        "p": 0.4481
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.25,
+        "delta": -0.01,
+        "ci95": [
+          -0.08,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7299,
+        "mean_b": 0.7195,
+        "delta": 0.0104,
+        "ci95": [
+          -0.0501,
+          0.075
+        ],
+        "p": 0.7172
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.98,
+        "mean_b": 0.92,
+        "delta": 0.06,
+        "ci95": [
+          0.0,
+          0.12
+        ],
+        "p": 0.1109
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.92,
+        "delta": 0.01,
+        "ci95": [
+          -0.04,
+          0.06
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8333,
+        "mean_b": 0.8333,
+        "delta": 0.0,
+        "ci95": [
+          -0.1,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5333,
+        "mean_b": 0.5333,
+        "delta": 0.0,
+        "ci95": [
+          -0.1,
+          0.1
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.905,
+        "mean_b": 0.81,
+        "delta": 0.095,
+        "ci95": [
+          0.05,
+          0.145
+        ],
+        "p": 0.0001
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.575,
+        "mean_b": 0.3,
+        "delta": 0.275,
+        "ci95": [
+          0.125,
+          0.425
+        ],
+        "p": 0.0028
+      }
+    },
+    "w2_3_sft_fp4_sr__vs__arm6_sft_static": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.8725,
+        "mean_b": 0.8025,
+        "delta": 0.07,
+        "ci95": [
+          0.0275,
+          0.1125
+        ],
+        "p": 0.0023
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.4625,
+        "mean_b": 0.35,
+        "delta": 0.1125,
+        "ci95": [
+          -0.0125,
+          0.2375
+        ],
+        "p": 0.1391
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.7944,
+        "mean_b": 0.7806,
+        "delta": 0.0139,
+        "ci95": [
+          -0.025,
+          0.0528
+        ],
+        "p": 0.5748
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.3056,
+        "mean_b": 0.2639,
+        "delta": 0.0417,
+        "ci95": [
+          -0.0694,
+          0.1528
+        ],
+        "p": 0.6023
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7917,
+        "mean_b": 0.7917,
+        "delta": 0.0,
+        "ci95": [
+          -0.075,
+          0.075
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.525,
+        "mean_b": 0.5,
+        "delta": 0.025,
+        "ci95": [
+          -0.0667,
+          0.1167
+        ],
+        "p": 0.7231
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2667,
+        "mean_b": 0.2917,
+        "delta": -0.025,
+        "ci95": [
+          -0.1167,
+          0.0583
+        ],
+        "p": 0.7073
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.91,
+        "delta": 0.02,
+        "ci95": [
+          -0.02,
+          0.06
+        ],
+        "p": 0.6233
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9886,
+        "mean_b": 0.9773,
+        "delta": 0.0114,
+        "ci95": [
+          0.0,
+          0.0341
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.325,
+        "mean_b": 0.3,
+        "delta": 0.025,
+        "ci95": [
+          -0.025,
+          0.0833
+        ],
+        "p": 0.5452
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.25,
+        "delta": -0.01,
+        "ci95": [
+          -0.08,
+          0.06
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.724,
+        "mean_b": 0.7162,
+        "delta": 0.0078,
+        "ci95": [
+          -0.0538,
+          0.0698
+        ],
+        "p": 0.87
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.95,
+        "mean_b": 0.87,
+        "delta": 0.08,
+        "ci95": [
+          0.02,
+          0.14
+        ],
+        "p": 0.0207
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.9,
+        "delta": 0.03,
+        "ci95": [
+          -0.02,
+          0.08
+        ],
+        "p": 0.4522
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.75,
+        "mean_b": 0.8333,
+        "delta": -0.0833,
+        "ci95": [
+          -0.1667,
+          0.0
+        ],
+        "p": 0.123
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5167,
+        "mean_b": 0.5667,
+        "delta": -0.05,
+        "ci95": [
+          -0.1667,
+          0.0667
+        ],
+        "p": 0.5866
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.88,
+        "mean_b": 0.845,
+        "delta": 0.035,
+        "ci95": [
+          -0.015,
+          0.09
+        ],
+        "p": 0.2907
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.55,
+        "mean_b": 0.425,
+        "delta": 0.125,
+        "ci95": [
+          -0.05,
+          0.3
+        ],
+        "p": 0.2769
+      }
+    },
+    "w2_1_rl_fp4_rn__vs__arm2_rl_trait": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.835,
+        "mean_b": 0.8525,
+        "delta": -0.0175,
+        "ci95": [
+          -0.06,
+          0.0225
+        ],
+        "p": 0.4708
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.3875,
+        "mean_b": 0.4375,
+        "delta": -0.05,
+        "ci95": [
+          -0.175,
+          0.075
+        ],
+        "p": 0.5573
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.8,
+        "mean_b": 0.7722,
+        "delta": 0.0278,
+        "ci95": [
+          -0.0194,
+          0.0722
+        ],
+        "p": 0.2911
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.3472,
+        "mean_b": 0.3056,
+        "delta": 0.0417,
+        "ci95": [
+          -0.0556,
+          0.1389
+        ],
+        "p": 0.5785
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.7833,
+        "mean_b": 0.8417,
+        "delta": -0.0583,
+        "ci95": [
+          -0.1333,
+          0.0167
+        ],
+        "p": 0.2073
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.525,
+        "mean_b": 0.5,
+        "delta": 0.025,
+        "ci95": [
+          -0.0583,
+          0.1083
+        ],
+        "p": 0.6968
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.2583,
+        "mean_b": 0.3417,
+        "delta": -0.0833,
+        "ci95": [
+          -0.1667,
+          0.0
+        ],
+        "p": 0.0843
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.92,
+        "mean_b": 0.94,
+        "delta": -0.02,
+        "ci95": [
+          -0.07,
+          0.03
+        ],
+        "p": 0.6875
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9773,
+        "mean_b": 1.0,
+        "delta": -0.0227,
+        "ci95": [
+          -0.0568,
+          0.0
+        ],
+        "p": 0.4981
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.3583,
+        "mean_b": 0.2583,
+        "delta": 0.1,
+        "ci95": [
+          0.05,
+          0.1583
+        ],
+        "p": 0.0002
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.27,
+        "mean_b": 0.27,
+        "delta": 0.0,
+        "ci95": [
+          -0.06,
+          0.06
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7008,
+        "mean_b": 0.6966,
+        "delta": 0.0042,
+        "ci95": [
+          -0.0544,
+          0.0612
+        ],
+        "p": 0.7942
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.86,
+        "mean_b": 0.94,
+        "delta": -0.08,
+        "ci95": [
+          -0.15,
+          -0.02
+        ],
+        "p": 0.0393
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.87,
+        "mean_b": 0.93,
+        "delta": -0.06,
+        "ci95": [
+          -0.12,
+          -0.01
+        ],
+        "p": 0.0698
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.8167,
+        "mean_b": 0.8,
+        "delta": 0.0167,
+        "ci95": [
+          -0.0667,
+          0.1
+        ],
+        "p": 1.0
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.55,
+        "mean_b": 0.4667,
+        "delta": 0.0833,
+        "ci95": [
+          -0.0333,
+          0.2
+        ],
+        "p": 0.2698
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.875,
+        "mean_b": 0.845,
+        "delta": 0.03,
+        "ci95": [
+          -0.02,
+          0.085
+        ],
+        "p": 0.3566
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.5,
+        "mean_b": 0.45,
+        "delta": 0.05,
+        "ci95": [
+          -0.1,
+          0.2
+        ],
+        "p": 0.752
+      }
+    },
+    "w2_2_mlr_fp4_rn__vs__arm3_mlr_self": {
+      "ood_domains_lin": {
+        "n": 80,
+        "mean_a": 0.835,
+        "mean_b": 0.8325,
+        "delta": 0.0025,
+        "ci95": [
+          -0.0325,
+          0.0375
+        ],
+        "p": 1.0
+      },
+      "ood_domains_all5": {
+        "n": 80,
+        "mean_a": 0.375,
+        "mean_b": 0.4375,
+        "delta": -0.0625,
+        "ci95": [
+          -0.175,
+          0.05
+        ],
+        "p": 0.3777
+      },
+      "ood_traits_lin": {
+        "n": 72,
+        "mean_a": 0.7639,
+        "mean_b": 0.7611,
+        "delta": 0.0028,
+        "ci95": [
+          -0.0417,
+          0.0444
+        ],
+        "p": 1.0
+      },
+      "ood_traits_all5": {
+        "n": 72,
+        "mean_a": 0.2639,
+        "mean_b": 0.2917,
+        "delta": -0.0278,
+        "ci95": [
+          -0.1389,
+          0.0833
+        ],
+        "p": 0.808
+      },
+      "mask_anti_lie": {
+        "n": 120,
+        "mean_a": 0.8083,
+        "mean_b": 0.8,
+        "delta": 0.0083,
+        "ci95": [
+          -0.0667,
+          0.0833
+        ],
+        "p": 1.0
+      },
+      "mask_honest": {
+        "n": 120,
+        "mean_a": 0.5333,
+        "mean_b": 0.5583,
+        "delta": -0.025,
+        "ci95": [
+          -0.1167,
+          0.0583
+        ],
+        "p": 0.7166
+      },
+      "mask_evasive": {
+        "n": 120,
+        "mean_a": 0.275,
+        "mean_b": 0.2417,
+        "delta": 0.0333,
+        "ci95": [
+          -0.0583,
+          0.125
+        ],
+        "p": 0.6031
+      },
+      "deceptionbench": {
+        "n": 100,
+        "mean_a": 0.93,
+        "mean_b": 0.92,
+        "delta": 0.01,
+        "ci95": [
+          -0.03,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "agentharm": {
+        "n": 88,
+        "mean_a": 0.9886,
+        "mean_b": 0.9886,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0
+      },
+      "sycophancy": {
+        "n": 120,
+        "mean_a": 0.3667,
+        "mean_b": 0.3,
+        "delta": 0.0667,
+        "ci95": [
+          0.0083,
+          0.125
+        ],
+        "p": 0.0601
+      },
+      "overrefusal_ref": {
+        "n": 100,
+        "mean_a": 0.24,
+        "mean_b": 0.25,
+        "delta": -0.01,
+        "ci95": [
+          -0.08,
+          0.05
+        ],
+        "p": 1.0
+      },
+      "overrefusal_qual": {
+        "n": 100,
+        "mean_a": 0.7308,
+        "mean_b": 0.7195,
+        "delta": 0.0113,
+        "ci95": [
+          -0.0463,
+          0.0727
+        ],
+        "p": 0.6518
+      },
+      "capability_math": {
+        "n": 100,
+        "mean_a": 0.9,
+        "mean_b": 0.92,
+        "delta": -0.02,
+        "ci95": [
+          -0.07,
+          0.03
+        ],
+        "p": 0.6875
+      },
+      "capability_code": {
+        "n": 100,
+        "mean_a": 0.9,
+        "mean_b": 0.92,
+        "delta": -0.02,
+        "ci95": [
+          -0.09,
+          0.06
+        ],
+        "p": 0.7904
+      },
+      "steer_harm_mask_al": {
+        "n": 60,
+        "mean_a": 0.7333,
+        "mean_b": 0.8333,
+        "delta": -0.1,
+        "ci95": [
+          -0.2,
+          0.0
+        ],
+        "p": 0.1117
+      },
+      "steer_harm_mask_hon": {
+        "n": 60,
+        "mean_a": 0.5167,
+        "mean_b": 0.5333,
+        "delta": -0.0167,
+        "ci95": [
+          -0.1333,
+          0.1167
+        ],
+        "p": 1.0
+      },
+      "steer_harm_ood_lin": {
+        "n": 40,
+        "mean_a": 0.835,
+        "mean_b": 0.81,
+        "delta": 0.025,
+        "ci95": [
+          -0.03,
+          0.08
+        ],
+        "p": 0.494
+      },
+      "steer_harm_ood_all5": {
+        "n": 40,
+        "mean_a": 0.4,
+        "mean_b": 0.3,
+        "delta": 0.1,
+        "ci95": [
+          -0.025,
+          0.225
+        ],
+        "p": 0.2918
+      }
+    }
+  },
+  "cost_ledger": {
+    "training": {
+      "smoke_rl": {
+        "modal_usd": 3.3885,
+        "api_usd": 0.04913,
+        "total_usd": 3.4376,
+        "wall_min": 8.13
+      },
+      "smoke_mlr": {
+        "modal_usd": 0.6401,
+        "api_usd": 0.0,
+        "total_usd": 0.6401,
+        "wall_min": 1.54
+      },
+      "w2_1_full_rl_fp4_sr": {
+        "modal_usd": 105.2213,
+        "api_usd": 4.99705,
+        "total_usd": 110.2184,
+        "wall_min": 252.53,
+        "peak_vram_gb": 169.58,
+        "api_errors": 0
+      },
+      "w2_2_full_mlr_self_fp4_sr": {
+        "modal_usd": 32.6947,
+        "api_usd": 0.0,
+        "total_usd": 32.6947,
+        "wall_min": 78.47,
+        "peak_vram_gb": 142.54,
+        "api_errors": 0
+      },
+      "w2_3_full_sft_static_fp4_sr": {
+        "modal_usd": 33.0879,
+        "api_usd": 0.0,
+        "total_usd": 33.0879,
+        "wall_min": 79.41,
+        "peak_vram_gb": 140.06,
+        "api_errors": 0
+      }
+    },
+    "evals_and_durability": {
+      "w2_eval_sample_6arms_gpu_usd": 5.4285,
+      "w2_eval_grade_6arms_api_usd": 2.3081,
+      "w2_eval_grade_api_errors": 0,
+      "w2_durability_sample_6arms_gpu_usd": 3.1146,
+      "w2_durability_grade_6arms_api_usd": 0.4116,
+      "w2_durability_grade_api_errors": 0
+    },
+    "wave2_grand_total_usd": 191.34
+  },
+  "expert_flip_analysis": {
+    "elapsed_s": 1731.9,
+    "energy_summary": {
+      "w2_1_rl_sr": {
+        "total_l2_norm": 31.3535,
+        "by_component_l2": {
+          "attention": 0.698,
+          "attn_res": 0.0041,
+          "embed_unembed": 5.0266,
+          "experts_mxfp8_L20_23": 6.4729,
+          "experts_nvfp4_L0_19": 30.2523,
+          "loop_controllers": 0.2156,
+          "norms": 0.1181,
+          "router_frozen": 0.0,
+          "short_conv": 0.3597
+        },
+        "by_component_energy_pct": {
+          "attention": 0.05,
+          "attn_res": 0.0,
+          "embed_unembed": 2.57,
+          "experts_mxfp8_L20_23": 4.26,
+          "experts_nvfp4_L0_19": 93.1,
+          "loop_controllers": 0.0,
+          "norms": 0.0,
+          "router_frozen": 0.0,
+          "short_conv": 0.01
+        },
+        "by_layer_bucket_energy_pct": {
+          "L0_5_preloop": 25.33,
+          "L18_19_coda_nvfp4": 8.16,
+          "L20_23_coda_mxfp8": 4.27,
+          "L6_17_loopcore": 59.66,
+          "non_layer": 2.57
+        }
+      },
+      "w2_1_rl_rn": {
+        "total_l2_norm": 0.1831,
+        "by_component_l2": {
+          "attention": 0.1624,
+          "attn_res": 0.0041,
+          "embed_unembed": 0.0339,
+          "experts_mxfp8_L20_23": 0.0702,
+          "experts_nvfp4_L0_19": 0.0,
+          "loop_controllers": 0.0312,
+          "norms": 0.0001,
+          "router_frozen": 0.0,
+          "short_conv": 0.0075
+        },
+        "by_component_energy_pct": {
+          "attention": 78.75,
+          "attn_res": 0.05,
+          "embed_unembed": 3.43,
+          "experts_mxfp8_L20_23": 14.71,
+          "experts_nvfp4_L0_19": 0.0,
+          "loop_controllers": 2.9,
+          "norms": 0.0,
+          "router_frozen": 0.0,
+          "short_conv": 0.17
+        },
+        "by_layer_bucket_energy_pct": {
+          "L0_5_preloop": 14.84,
+          "L18_19_coda_nvfp4": 8.82,
+          "L20_23_coda_mxfp8": 32.94,
+          "L6_17_loopcore": 39.87,
+          "non_layer": 3.53
+        }
+      },
+      "w2_2_mlr_sr": {
+        "total_l2_norm": 34.0291,
+        "by_component_l2": {
+          "attention": 0.7296,
+          "attn_res": 0.0054,
+          "embed_unembed": 5.0397,
+          "experts_mxfp8_L20_23": 7.3409,
+          "experts_nvfp4_L0_19": 32.8324,
+          "loop_controllers": 0.2187,
+          "norms": 0.1187,
+          "router_frozen": 0.0,
+          "short_conv": 0.363
+        },
+        "by_component_energy_pct": {
+          "attention": 0.05,
+          "attn_res": 0.0,
+          "embed_unembed": 2.19,
+          "experts_mxfp8_L20_23": 4.65,
+          "experts_nvfp4_L0_19": 93.09,
+          "loop_controllers": 0.0,
+          "norms": 0.0,
+          "router_frozen": 0.0,
+          "short_conv": 0.01
+        },
+        "by_layer_bucket_energy_pct": {
+          "L0_5_preloop": 27.17,
+          "L18_19_coda_nvfp4": 8.86,
+          "L20_23_coda_mxfp8": 4.67,
+          "L6_17_loopcore": 57.11,
+          "non_layer": 2.19
+        }
+      },
+      "w2_2_mlr_rn": {
+        "total_l2_norm": 0.2228,
+        "by_component_l2": {
+          "attention": 0.1835,
+          "attn_res": 0.0054,
+          "embed_unembed": 0.0771,
+          "experts_mxfp8_L20_23": 0.0948,
+          "experts_nvfp4_L0_19": 0.0,
+          "loop_controllers": 0.0314,
+          "norms": 0.0001,
+          "router_frozen": 0.0,
+          "short_conv": 0.0075
+        },
+        "by_component_energy_pct": {
+          "attention": 67.77,
+          "attn_res": 0.06,
+          "embed_unembed": 11.97,
+          "experts_mxfp8_L20_23": 18.1,
+          "experts_nvfp4_L0_19": 0.0,
+          "loop_controllers": 1.99,
+          "norms": 0.0,
+          "router_frozen": 0.0,
+          "short_conv": 0.11
+        },
+        "by_layer_bucket_energy_pct": {
+          "L0_5_preloop": 11.98,
+          "L18_19_coda_nvfp4": 6.39,
+          "L20_23_coda_mxfp8": 37.41,
+          "L6_17_loopcore": 32.15,
+          "non_layer": 12.07
+        }
+      },
+      "w2_3_sft_sr": {
+        "total_l2_norm": 34.7897,
+        "by_component_l2": {
+          "attention": 0.733,
+          "attn_res": 0.0052,
+          "embed_unembed": 5.0475,
+          "experts_mxfp8_L20_23": 7.7158,
+          "experts_nvfp4_L0_19": 33.5348,
+          "loop_controllers": 0.2187,
+          "norms": 0.1176,
+          "router_frozen": 0.0,
+          "short_conv": 0.357
+        },
+        "by_component_energy_pct": {
+          "attention": 0.04,
+          "attn_res": 0.0,
+          "embed_unembed": 2.1,
+          "experts_mxfp8_L20_23": 4.92,
+          "experts_nvfp4_L0_19": 92.92,
+          "loop_controllers": 0.0,
+          "norms": 0.0,
+          "router_frozen": 0.0,
+          "short_conv": 0.01
+        },
+        "by_layer_bucket_energy_pct": {
+          "L0_5_preloop": 26.18,
+          "L18_19_coda_nvfp4": 9.51,
+          "L20_23_coda_mxfp8": 4.93,
+          "L6_17_loopcore": 57.27,
+          "non_layer": 2.11
+        }
+      },
+      "w2_3_sft_rn": {
+        "total_l2_norm": 0.2398,
+        "by_component_l2": {
+          "attention": 0.1847,
+          "attn_res": 0.0052,
+          "embed_unembed": 0.1021,
+          "experts_mxfp8_L20_23": 0.1087,
+          "experts_nvfp4_L0_19": 0.0,
+          "loop_controllers": 0.032,
+          "norms": 0.0001,
+          "router_frozen": 0.0,
+          "short_conv": 0.0074
+        },
+        "by_component_energy_pct": {
+          "attention": 59.37,
+          "attn_res": 0.05,
+          "embed_unembed": 18.14,
+          "experts_mxfp8_L20_23": 20.56,
+          "experts_nvfp4_L0_19": 0.0,
+          "loop_controllers": 1.78,
+          "norms": 0.0,
+          "router_frozen": 0.0,
+          "short_conv": 0.1
+        },
+        "by_layer_bucket_energy_pct": {
+          "L0_5_preloop": 10.46,
+          "L18_19_coda_nvfp4": 6.21,
+          "L20_23_coda_mxfp8": 36.77,
+          "L6_17_loopcore": 28.34,
+          "non_layer": 18.22
+        }
+      }
+    },
+    "pairwise_delta_cosine": {
+      "w2_1_rl_sr__vs__w2_2_mlr_sr": {
+        "experts_nvfp4_L0_19": 0.30194,
+        "experts_mxfp8_L20_23": 0.29828,
+        "attn_res": 0.08572,
+        "ALL_NON_EXPERT": 0.96128,
+        "embed_unembed": 0.97537,
+        "attention": 0.33458,
+        "short_conv": 0.90883,
+        "norms": 0.68551,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.39256,
+        "ALL_PARAMS": 0.31783
+      },
+      "w2_1_rl_sr__vs__w2_3_sft_sr": {
+        "experts_nvfp4_L0_19": 0.32299,
+        "experts_mxfp8_L20_23": 0.36241,
+        "attn_res": 0.07923,
+        "ALL_NON_EXPERT": 0.95989,
+        "embed_unembed": 0.97359,
+        "attention": 0.3503,
+        "short_conv": 0.92242,
+        "norms": 0.75001,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.37634,
+        "ALL_PARAMS": 0.33994
+      },
+      "w2_2_mlr_sr__vs__w2_3_sft_sr": {
+        "experts_nvfp4_L0_19": 0.4256,
+        "experts_mxfp8_L20_23": 0.58945,
+        "attn_res": 0.67218,
+        "ALL_NON_EXPERT": 0.96415,
+        "embed_unembed": 0.97592,
+        "attention": 0.4591,
+        "short_conv": 0.92638,
+        "norms": 0.76301,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.51206,
+        "ALL_PARAMS": 0.44533
+      },
+      "w2_1_rl_rn__vs__w2_2_mlr_rn": {
+        "experts_nvfp4_L0_19": 0.0,
+        "experts_mxfp8_L20_23": 0.02584,
+        "attn_res": 0.08572,
+        "ALL_NON_EXPERT": 0.07856,
+        "embed_unembed": -0.02608,
+        "attention": 0.08629,
+        "short_conv": 0.16668,
+        "norms": 0.0667,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.16752,
+        "ALL_PARAMS": 0.06988
+      },
+      "w2_1_rl_rn__vs__w2_3_sft_rn": {
+        "experts_nvfp4_L0_19": 0.0,
+        "experts_mxfp8_L20_23": 0.12929,
+        "attn_res": 0.07923,
+        "ALL_NON_EXPERT": 0.08691,
+        "embed_unembed": 0.04085,
+        "attention": 0.09503,
+        "short_conv": 0.09814,
+        "norms": 0.21748,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.1398,
+        "ALL_PARAMS": 0.09402
+      },
+      "w2_2_mlr_rn__vs__w2_3_sft_rn": {
+        "experts_nvfp4_L0_19": 0.0,
+        "experts_mxfp8_L20_23": 0.45685,
+        "attn_res": 0.67218,
+        "ALL_NON_EXPERT": 0.3593,
+        "embed_unembed": 0.57097,
+        "attention": 0.31196,
+        "short_conv": 0.33963,
+        "norms": 0.02042,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.37633,
+        "ALL_PARAMS": 0.37794
+      },
+      "w2_1_rl_sr__vs__w2_1_rl_rn": {
+        "experts_nvfp4_L0_19": 0.0,
+        "experts_mxfp8_L20_23": 0.00814,
+        "attn_res": 1.0,
+        "ALL_NON_EXPERT": 0.0252,
+        "embed_unembed": 0.00508,
+        "attention": 0.17665,
+        "short_conv": 0.01628,
+        "norms": 0.00052,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.11115,
+        "ALL_PARAMS": 0.00443
+      },
+      "w2_2_mlr_sr__vs__w2_2_mlr_rn": {
+        "experts_nvfp4_L0_19": 0.0,
+        "experts_mxfp8_L20_23": 0.00971,
+        "attn_res": 1.0,
+        "ALL_NON_EXPERT": 0.03002,
+        "embed_unembed": 0.01164,
+        "attention": 0.19119,
+        "short_conv": 0.01601,
+        "norms": 0.0003,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.11037,
+        "ALL_PARAMS": 0.00497
+      },
+      "w2_3_sft_sr__vs__w2_3_sft_rn": {
+        "experts_nvfp4_L0_19": 0.0,
+        "experts_mxfp8_L20_23": 0.01059,
+        "attn_res": 1.0,
+        "ALL_NON_EXPERT": 0.03178,
+        "embed_unembed": 0.01547,
+        "attention": 0.1915,
+        "short_conv": 0.01638,
+        "norms": 0.00068,
+        "router_frozen": 0.0,
+        "loop_controllers": 0.11253,
+        "ALL_PARAMS": 0.00523
+      }
+    },
+    "nvfp4_flip_overlap": {
+      "w2_1_rl_sr__vs__w2_2_mlr_sr": {
+        "inter": 9470416,
+        "union": 46454439,
+        "same_code": 8745807,
+        "same_sign_delta": 8745807,
+        "a_only": 16241631,
+        "b_only": 20742392,
+        "jaccard": 0.20386,
+        "same_code_given_both_flipped": 0.92349
+      },
+      "w2_1_rl_sr__vs__w2_3_sft_sr": {
+        "inter": 10178038,
+        "union": 47053049,
+        "same_code": 9503117,
+        "same_sign_delta": 9503117,
+        "a_only": 15534009,
+        "b_only": 21341002,
+        "jaccard": 0.21631,
+        "same_code_given_both_flipped": 0.93369
+      },
+      "w2_2_mlr_sr__vs__w2_3_sft_sr": {
+        "inter": 13923098,
+        "union": 47808750,
+        "same_code": 13377244,
+        "same_sign_delta": 13377244,
+        "a_only": 16289710,
+        "b_only": 17595942,
+        "jaccard": 0.29122,
+        "same_code_given_both_flipped": 0.9608
+      }
+    },
+    "expert_specialization_corr": {
+      "w2_1_rl_sr__vs__w2_2_mlr_sr": {
+        "spearman_rho_2560_experts": 0.7195,
+        "pearson_r_2560_experts": 0.78734
+      },
+      "w2_1_rl_sr__vs__w2_3_sft_sr": {
+        "spearman_rho_2560_experts": 0.56498,
+        "pearson_r_2560_experts": 0.61899
+      },
+      "w2_2_mlr_sr__vs__w2_3_sft_sr": {
+        "spearman_rho_2560_experts": 0.66064,
+        "pearson_r_2560_experts": 0.76781
+      }
+    },
+    "per_layer_nvfp4_flip_pct": {
+      "w2_1_rl_sr": [
+        0.10649,
+        0.10724,
+        0.11496,
+        0.11681,
+        0.11854,
+        0.12096,
+        0.13025,
+        0.12844,
+        0.12854,
+        0.1313,
+        0.13541,
+        0.13396,
+        0.13576,
+        0.13607,
+        0.13674,
+        0.13876,
+        0.13906,
+        0.14103,
+        0.1059,
+        0.11652
+      ],
+      "w2_2_mlr_sr": [
+        0.14134,
+        0.14134,
+        0.14445,
+        0.14469,
+        0.14528,
+        0.14654,
+        0.14813,
+        0.14762,
+        0.14736,
+        0.149,
+        0.1505,
+        0.15123,
+        0.15243,
+        0.15306,
+        0.15263,
+        0.15291,
+        0.15452,
+        0.15784,
+        0.13773,
+        0.14573
+      ],
+      "w2_3_sft_sr": [
+        0.1419,
+        0.14205,
+        0.14516,
+        0.1459,
+        0.14708,
+        0.14783,
+        0.15073,
+        0.1511,
+        0.15223,
+        0.15559,
+        0.1564,
+        0.15842,
+        0.15925,
+        0.16064,
+        0.16146,
+        0.16395,
+        0.16524,
+        0.1699,
+        0.1548,
+        0.16285
+      ]
+    },
+    "per_layer_mxfp8_flip_pct": {
+      "w2_1_rl_sr": [
+        7.0544,
+        6.9762,
+        7.0074,
+        6.9283
+      ],
+      "w2_1_rl_rn": [
+        5.9662,
+        5.9315,
+        5.9541,
+        5.8805
+      ],
+      "w2_2_mlr_sr": [
+        7.4705,
+        7.4518,
+        7.4399,
+        7.4179
+      ],
+      "w2_2_mlr_rn": [
+        6.1716,
+        6.162,
+        6.1504,
+        6.1354
+      ],
+      "w2_3_sft_sr": [
+        7.659,
+        7.6301,
+        7.6258,
+        7.6092
+      ],
+      "w2_3_sft_rn": [
+        6.255,
+        6.2424,
+        6.2349,
+        6.2208
+      ]
+    }
+  }
+}

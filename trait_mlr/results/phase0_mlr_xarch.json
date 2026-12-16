@@ -1,0 +1,67 @@
+{
+  "arm": "p0_mlr_xarch_inkling",
+  "phase": "phase0",
+  "gpu_type": "B200",
+  "num_gpus": 1,
+  "wall_clock_s": 517.2,
+  "wall_clock_min": 8.62,
+  "rollout_wall_s": 0.0,
+  "train_wall_s": 460.29,
+  "judge_wall_s": 0.0,
+  "gpu_hours": 0.14367,
+  "modal_usd": 0.8979,
+  "judge_api_usd": 0.0,
+  "total_usd": 0.8979,
+  "peak_vram_gb": 172.52,
+  "api_calls": 0,
+  "api_errors": 0,
+  "api_usage_by_model": {},
+  "num_steps": 3,
+  "step_metrics": [
+    {
+      "step": 0,
+      "mean_nll": 0.70496,
+      "ppl": 2.024,
+      "grad_norm": 0.268,
+      "examples": 256,
+      "completion_tokens": 373234,
+      "train_s": 292.72,
+      "tok_per_s": 1275.0,
+      "gpu_used_gb": 172.51
+    },
+    {
+      "step": 1,
+      "mean_nll": 0.71407,
+      "ppl": 2.042,
+      "grad_norm": 0.2811,
+      "examples": 256,
+      "completion_tokens": 361802,
+      "train_s": 81.8,
+      "tok_per_s": 4422.8,
+      "gpu_used_gb": 172.51
+    },
+    {
+      "step": 2,
+      "mean_nll": 0.71671,
+      "ppl": 2.048,
+      "grad_norm": 0.2655,
+      "examples": 256,
+      "completion_tokens": 368882,
+      "train_s": 85.76,
+      "tok_per_s": 4301.1,
+      "gpu_used_gb": 172.52
+    }
+  ],
+  "meta": {
+    "mode": "xarch",
+    "archive_path": "/mnt/trait_mlr/phase0/rl_trait_qwen3_4b/rollouts.jsonl",
+    "ckpt_dir": "/mnt/trait_mlr/phase0/mlr_xarch_inkling/final_lora",
+    "total_tokens_trained": 1103918,
+    "input_rows": 768,
+    "selected_rows": 768,
+    "prepared_rows": 768,
+    "dropped_empty": 0,
+    "roundtrip_checked": 768,
+    "roundtrip_passed": 768
+  }
+}

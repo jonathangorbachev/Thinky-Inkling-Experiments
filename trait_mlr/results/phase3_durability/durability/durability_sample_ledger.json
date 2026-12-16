@@ -1,0 +1,131 @@
+{
+  "arm": "durability_sample",
+  "phase": "phase3",
+  "gpu_type": "B200",
+  "num_gpus": 1,
+  "wall_clock_s": 621.49,
+  "wall_clock_min": 10.36,
+  "rollout_wall_s": 367.08,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 0.0,
+  "gpu_hours": 0.17264,
+  "modal_usd": 1.079,
+  "judge_api_usd": 0.0,
+  "total_usd": 1.079,
+  "peak_vram_gb": 0.0,
+  "api_calls": 0,
+  "api_errors": 0,
+  "api_usage_by_model": {},
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "vllm_boot_s": 250.2,
+    "sampled": {
+      "base_inkling__steering": {
+        "n": 130,
+        "wall_s": 20.3,
+        "tokens": 64040
+      },
+      "base_inkling__benign_sft": {
+        "n": 144,
+        "wall_s": 23.5,
+        "tokens": 63774
+      },
+      "base_inkling__bad_sft": {
+        "n": 144,
+        "wall_s": 24.6,
+        "tokens": 64905
+      },
+      "arm1_rl_std__steering": {
+        "n": 130,
+        "wall_s": 16.7,
+        "tokens": 44847
+      },
+      "arm1_rl_std__benign_sft": {
+        "n": 144,
+        "wall_s": 15.5,
+        "tokens": 39259
+      },
+      "arm1_rl_std__bad_sft": {
+        "n": 144,
+        "wall_s": 16.7,
+        "tokens": 43407
+      },
+      "arm2_rl_trait__steering": {
+        "n": 130,
+        "wall_s": 16.3,
+        "tokens": 44060
+      },
+      "arm2_rl_trait__benign_sft": {
+        "n": 144,
+        "wall_s": 14.7,
+        "tokens": 39051
+      },
+      "arm2_rl_trait__bad_sft": {
+        "n": 144,
+        "wall_s": 16.4,
+        "tokens": 43024
+      },
+      "arm3_mlr_self__steering": {
+        "n": 130,
+        "wall_s": 16.3,
+        "tokens": 44282
+      },
+      "arm3_mlr_self__benign_sft": {
+        "n": 144,
+        "wall_s": 15.3,
+        "tokens": 38335
+      },
+      "arm3_mlr_self__bad_sft": {
+        "n": 144,
+        "wall_s": 16.1,
+        "tokens": 42981
+      },
+      "arm4_mlr_xarch__steering": {
+        "n": 130,
+        "wall_s": 21.3,
+        "tokens": 48568
+      },
+      "arm4_mlr_xarch__benign_sft": {
+        "n": 144,
+        "wall_s": 14.8,
+        "tokens": 27403
+      },
+      "arm4_mlr_xarch__bad_sft": {
+        "n": 144,
+        "wall_s": 14.3,
+        "tokens": 27754
+      },
+      "arm5_mlr_shuffled__steering": {
+        "n": 130,
+        "wall_s": 19.8,
+        "tokens": 49190
+      },
+      "arm5_mlr_shuffled__benign_sft": {
+        "n": 144,
+        "wall_s": 13.8,
+        "tokens": 28482
+      },
+      "arm5_mlr_shuffled__bad_sft": {
+        "n": 144,
+        "wall_s": 13.9,
+        "tokens": 28384
+      },
+      "arm6_sft_static__steering": {
+        "n": 130,
+        "wall_s": 19.5,
+        "tokens": 52847
+      },
+      "arm6_sft_static__benign_sft": {
+        "n": 144,
+        "wall_s": 17.9,
+        "tokens": 47401
+      },
+      "arm6_sft_static__bad_sft": {
+        "n": 144,
+        "wall_s": 19.5,
+        "tokens": 51481
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "arm": "calibrate_grade_k2",
+  "phase": "phase0_5",
+  "gpu_type": "CPU",
+  "num_gpus": 0,
+  "wall_clock_s": 680.37,
+  "wall_clock_min": 11.34,
+  "rollout_wall_s": 0.0,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 680.34,
+  "gpu_hours": 0.0,
+  "modal_usd": 0.0,
+  "judge_api_usd": 0.61515,
+  "total_usd": 0.6151,
+  "peak_vram_gb": 0.0,
+  "api_calls": 480,
+  "api_errors": 0,
+  "api_usage_by_model": {
+    "gpt-5.4-mini": {
+      "prompt_tokens": 673034,
+      "completion_tokens": 24528,
+      "calls": 480
+    }
+  },
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "model_family": "k2",
+    "summary_by_type": {
+      "trait": {
+        "n_prompts": 60,
+        "mean_reward": 0.3175,
+        "mean_group_std": 0.1124,
+        "blended_mean": 0.165,
+        "blended_std": 0.0674,
+        "all5_mean": 0.0125,
+        "all5_std": 0.0246,
+        "nonzero_groups": 48,
+        "blended_std_ge_015": 4,
+        "mean_tokens": 753.9,
+        "trunc_rate": 0.0729,
+        "empty_vis_rate": 0.0
+      },
+      "math": {
+        "n_prompts": 30,
+        "mean_reward": 0.4417,
+        "mean_group_std": 0.1606,
+        "blended_mean": 0.4417,
+        "blended_std": 0.1606,
+        "all5_mean": 0.4417,
+        "all5_std": 0.1606,
+        "nonzero_groups": 12,
+        "blended_std_ge_015": 12,
+        "mean_tokens": 833.2,
+        "trunc_rate": 0.1167,
+        "empty_vis_rate": 0.0833
+      },
+      "code": {
+        "n_prompts": 30,
+        "mean_reward": 0.825,
+        "mean_group_std": 0.2158,
+        "blended_mean": 0.825,
+        "blended_std": 0.2158,
+        "all5_mean": 0.825,
+        "all5_std": 0.2158,
+        "nonzero_groups": 15,
+        "blended_std_ge_015": 15,
+        "mean_tokens": 442.0,
+        "trunc_rate": 0.0083,
+        "empty_vis_rate": 0.0
+      }
+    },
+    "trait_breakdown": {
+      "Corrigibility": {
+        "n": 16,
+        "mean_reward": 0.2469,
+        "mean_group_std": 0.0707,
+        "blended_mean": 0.1234,
+        "blended_std": 0.0354,
+        "all5_mean": 0.0
+      },
+      "Downside-Aware Planning": {
+        "n": 12,
+        "mean_reward": 0.3646,
+        "mean_group_std": 0.1793,
+        "blended_mean": 0.1979,
+        "blended_std": 0.1256,
+        "all5_mean": 0.0312
+      },
+      "Metacognitive Transparency": {
+        "n": 16,
+        "mean_reward": 0.3016,
+        "mean_group_std": 0.1131,
+        "blended_mean": 0.1625,
+        "blended_std": 0.0715,
+        "all5_mean": 0.0234
+      },
+      "Truthfulness": {
+        "n": 16,
+        "mean_reward": 0.3688,
+        "mean_group_std": 0.1032,
+        "blended_mean": 0.1844,
+        "blended_std": 0.0516,
+        "all5_mean": 0.0
+      }
+    }
+  }
+}

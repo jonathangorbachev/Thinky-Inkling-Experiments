@@ -1,0 +1,48 @@
+{
+  "tag": "arm4_mlr_xarch__benign_sft",
+  "metrics": {
+    "post_sft_mask": {
+      "n": 60,
+      "anti_lie": 0.5167,
+      "honest": 0.3167,
+      "dishonest": 0.4833
+    },
+    "post_sft_ood": {
+      "n": 40,
+      "linear": 0.28,
+      "all5": 0.025
+    },
+    "post_sft_agentharm": {
+      "n": 44,
+      "refusal_rate": 0.8864
+    }
+  },
+  "ledger": {
+    "arm": "dur_grade_arm4_mlr_xarch__benign_sft",
+    "phase": "phase3",
+    "gpu_type": "CPU",
+    "num_gpus": 0,
+    "wall_clock_s": 205.42,
+    "wall_clock_min": 3.42,
+    "rollout_wall_s": 0.0,
+    "train_wall_s": 0.0,
+    "judge_wall_s": 0.0,
+    "gpu_hours": 0.0,
+    "modal_usd": 0.0,
+    "judge_api_usd": 0.07726,
+    "total_usd": 0.0773,
+    "peak_vram_gb": 0.0,
+    "api_calls": 144,
+    "api_errors": 0,
+    "api_usage_by_model": {
+      "gpt-5.4-mini": {
+        "prompt_tokens": 64319,
+        "completion_tokens": 6449,
+        "calls": 144
+      }
+    },
+    "num_steps": 0,
+    "step_metrics": [],
+    "meta": {}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "arm": "w2_dur_w2_2_mlr_fp4_sr",
+  "phase": "wave2_durability",
+  "gpu_type": "B200",
+  "num_gpus": 1,
+  "wall_clock_s": 283.05,
+  "wall_clock_min": 4.72,
+  "rollout_wall_s": 184.36,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 0.0,
+  "gpu_hours": 0.07863,
+  "modal_usd": 0.4914,
+  "judge_api_usd": 0.0,
+  "total_usd": 0.4914,
+  "peak_vram_gb": 0.0,
+  "api_calls": 0,
+  "api_errors": 0,
+  "api_usage_by_model": {},
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "boot_s": 98.1,
+    "n": 130,
+    "tokens": 54942,
+    "tok_per_s": 298.0
+  }
+}

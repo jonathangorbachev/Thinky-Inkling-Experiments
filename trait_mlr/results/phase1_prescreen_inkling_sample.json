@@ -1,0 +1,30 @@
+{
+  "arm": "calibrate_sample_inkling",
+  "phase": "phase1_prescreen",
+  "gpu_type": "B200",
+  "num_gpus": 1,
+  "wall_clock_s": 551.52,
+  "wall_clock_min": 9.19,
+  "rollout_wall_s": 296.82,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 0.0,
+  "gpu_hours": 0.1532,
+  "modal_usd": 0.9575,
+  "judge_api_usd": 0.0,
+  "total_usd": 0.9575,
+  "peak_vram_gb": 0.0,
+  "api_calls": 0,
+  "api_errors": 0,
+  "api_usage_by_model": {},
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "model_family": "inkling",
+    "reasoning_effort": "low",
+    "vllm_boot_s": 252.2,
+    "rollout_tok_per_s": 7141.7,
+    "total_gen_tokens": 2119782,
+    "num_rollouts": 3040,
+    "raw_rollouts_path": "/mnt/trait_mlr/phase1/prescreen_inkling/raw_rollouts.jsonl"
+  }
+}

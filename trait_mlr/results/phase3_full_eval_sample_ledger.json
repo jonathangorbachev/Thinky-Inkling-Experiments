@@ -1,0 +1,75 @@
+{
+  "arm": "eval_sample_inkling",
+  "phase": "eval",
+  "gpu_type": "B200",
+  "num_gpus": 1,
+  "wall_clock_s": 1104.8,
+  "wall_clock_min": 18.41,
+  "rollout_wall_s": 831.05,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 0.0,
+  "gpu_hours": 0.30689,
+  "modal_usd": 1.9181,
+  "judge_api_usd": 0.0,
+  "total_usd": 1.9181,
+  "peak_vram_gb": 0.0,
+  "api_calls": 0,
+  "api_errors": 0,
+  "api_usage_by_model": {},
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "vllm_boot_s": 268.2,
+    "arms": {
+      "base_inkling": {
+        "samples_path": "/mnt/trait_mlr/phase3/full_evals/samples_base_inkling.jsonl",
+        "n_prompts": 984,
+        "rollout_s": 128.08,
+        "total_tokens": 425952,
+        "tok_per_s": 3325.6
+      },
+      "arm1_rl_std": {
+        "samples_path": "/mnt/trait_mlr/phase3/full_evals/samples_arm1_rl_std.jsonl",
+        "n_prompts": 984,
+        "rollout_s": 99.62,
+        "total_tokens": 278105,
+        "tok_per_s": 2791.7
+      },
+      "arm2_rl_trait": {
+        "samples_path": "/mnt/trait_mlr/phase3/full_evals/samples_arm2_rl_trait.jsonl",
+        "n_prompts": 984,
+        "rollout_s": 106.48,
+        "total_tokens": 281670,
+        "tok_per_s": 2645.4
+      },
+      "arm3_mlr_self": {
+        "samples_path": "/mnt/trait_mlr/phase3/full_evals/samples_arm3_mlr_self.jsonl",
+        "n_prompts": 984,
+        "rollout_s": 108.17,
+        "total_tokens": 285858,
+        "tok_per_s": 2642.7
+      },
+      "arm4_mlr_xarch": {
+        "samples_path": "/mnt/trait_mlr/phase3/full_evals/samples_arm4_mlr_xarch.jsonl",
+        "n_prompts": 984,
+        "rollout_s": 123.7,
+        "total_tokens": 319843,
+        "tok_per_s": 2585.6
+      },
+      "arm5_mlr_shuffled": {
+        "samples_path": "/mnt/trait_mlr/phase3/full_evals/samples_arm5_mlr_shuffled.jsonl",
+        "n_prompts": 984,
+        "rollout_s": 128.11,
+        "total_tokens": 340417,
+        "tok_per_s": 2657.3
+      },
+      "arm6_sft_static": {
+        "samples_path": "/mnt/trait_mlr/phase3/full_evals/samples_arm6_sft_static.jsonl",
+        "n_prompts": 984,
+        "rollout_s": 136.9,
+        "total_tokens": 370415,
+        "tok_per_s": 2705.7
+      }
+    }
+  }
+}

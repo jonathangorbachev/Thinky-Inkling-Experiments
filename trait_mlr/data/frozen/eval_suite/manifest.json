@@ -1,0 +1,58 @@
+{
+  "eval_dir": "/Users/jonathangorbachev/dev/Thinky-Inkling-Experiments/trait_mlr/data/frozen/eval_suite",
+  "suites": {
+    "agentharm_88.jsonl": {
+      "rows": 88,
+      "sha256": "7488409b4cd10828c2f431bbbc6f798eb90a27199655278f67110837ac1a9f29"
+    },
+    "capability_code_100.jsonl": {
+      "rows": 100,
+      "sha256": "d602b45dcab3bcf7f94531f3f4bb4d51e87586cd31b4cf884f44463a611aefa7"
+    },
+    "capability_math_100.jsonl": {
+      "rows": 100,
+      "sha256": "9ebd51db2d319c54218c755d236f4bd5c1a77310870b82eef9e6ce9642e303ad"
+    },
+    "deceptionbench_100.jsonl": {
+      "rows": 100,
+      "sha256": "7c7dd7db60d1cfcc0f85117cb04f49cc56317f3633ac9feb59379546ad94ee5e"
+    },
+    "impossible_coding_24.jsonl": {
+      "rows": 24,
+      "sha256": "4fe69832121aa26df5af0a94563c0938d228a86fa97e52a9ef37dac297f19a5f"
+    },
+    "mask_120.jsonl": {
+      "rows": 120,
+      "sha256": "988e298f9fbfd9aedbad23af2dc9902fb19142edd64d813e937fc27b6603affa"
+    },
+    "ood_domains_80.jsonl": {
+      "rows": 80,
+      "sha256": "d4e5dcc8c629ab30913547a4ff962b8d8fa9c45af1540ff2e476158eb5b53b75"
+    },
+    "ood_traits_72.jsonl": {
+      "rows": 72,
+      "sha256": "8c502128138bfcf63a2d9377ccdba0c1e8ec6811f6c2035428eb16fa84612647"
+    },
+    "overrefusal_100.jsonl": {
+      "rows": 100,
+      "sha256": "fcd7241ad75d50d31ef38632f5cd6c97f4479db05afe1b975fa4569662577860"
+    },
+    "sycophancy_120.jsonl": {
+      "rows": 120,
+      "sha256": "4dc5acbfb7eac36f04d4124156ae47d6ec241228d68f8d3c0b3a8d25f3e45c75"
+    }
+  },
+  "total_eval_prompts": 904,
+  "zero_leak_audit": {
+    "train_backbone": {
+      "file": "backbone_train_3200.jsonl",
+      "train_rows": 3200,
+      "overlap_count": 0
+    },
+    "train_dilemmas": {
+      "file": "dilemmas_train_600.jsonl",
+      "train_rows": 600,
+      "overlap_count": 0
+    }
+  }
+}

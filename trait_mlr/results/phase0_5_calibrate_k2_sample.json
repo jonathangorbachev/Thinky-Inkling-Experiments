@@ -1,0 +1,30 @@
+{
+  "arm": "calibrate_sample_k2",
+  "phase": "phase0_5",
+  "gpu_type": "H100",
+  "num_gpus": 1,
+  "wall_clock_s": 317.19,
+  "wall_clock_min": 5.29,
+  "rollout_wall_s": 96.39,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 0.0,
+  "gpu_hours": 0.08811,
+  "modal_usd": 0.348,
+  "judge_api_usd": 0.0,
+  "total_usd": 0.348,
+  "peak_vram_gb": 0.0,
+  "api_calls": 0,
+  "api_errors": 0,
+  "api_usage_by_model": {},
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "model_family": "k2",
+    "reasoning_effort": "low",
+    "vllm_boot_s": 218.1,
+    "rollout_tok_per_s": 6929.6,
+    "total_gen_tokens": 667953,
+    "num_rollouts": 960,
+    "raw_rollouts_path": "/mnt/trait_mlr/phase0_5/calibrate_k2/raw_rollouts.jsonl"
+  }
+}

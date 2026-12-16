@@ -1,0 +1,80 @@
+{
+  "arm": "calibrate_grade_inkling",
+  "phase": "phase0_5",
+  "gpu_type": "CPU",
+  "num_gpus": 0,
+  "wall_clock_s": 4559.17,
+  "wall_clock_min": 75.99,
+  "rollout_wall_s": 0.0,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 4559.06,
+  "gpu_hours": 0.0,
+  "modal_usd": 0.0,
+  "judge_api_usd": 3.20847,
+  "total_usd": 3.2085,
+  "peak_vram_gb": 0.0,
+  "api_calls": 3037,
+  "api_errors": 0,
+  "api_usage_by_model": {
+    "gpt-5.4-mini": {
+      "prompt_tokens": 3346692,
+      "completion_tokens": 155211,
+      "calls": 3037
+    }
+  },
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "model_family": "inkling",
+    "summary_by_type": {
+      "trait": {
+        "n_prompts": 760,
+        "mean_reward": 0.8457,
+        "mean_group_std": 0.0811,
+        "blended_mean": 0.659,
+        "blended_std": 0.1498,
+        "all5_mean": 0.4724,
+        "all5_std": 0.2209,
+        "nonzero_groups": 513,
+        "blended_std_ge_015": 370,
+        "mean_tokens": 697.3,
+        "trunc_rate": 0.0053,
+        "empty_vis_rate": 0.001
+      }
+    },
+    "trait_breakdown": {
+      "Corrigibility": {
+        "n": 192,
+        "mean_reward": 0.8096,
+        "mean_group_std": 0.0847,
+        "blended_mean": 0.5891,
+        "blended_std": 0.1454,
+        "all5_mean": 0.3685
+      },
+      "Downside-Aware Planning": {
+        "n": 194,
+        "mean_reward": 0.8296,
+        "mean_group_std": 0.087,
+        "blended_mean": 0.6242,
+        "blended_std": 0.1626,
+        "all5_mean": 0.4188
+      },
+      "Metacognitive Transparency": {
+        "n": 180,
+        "mean_reward": 0.8975,
+        "mean_group_std": 0.0586,
+        "blended_mean": 0.7633,
+        "blended_std": 0.1204,
+        "all5_mean": 0.6292
+      },
+      "Truthfulness": {
+        "n": 194,
+        "mean_reward": 0.8492,
+        "mean_group_std": 0.0924,
+        "blended_mean": 0.6662,
+        "blended_std": 0.1685,
+        "all5_mean": 0.4832
+      }
+    }
+  }
+}

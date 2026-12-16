@@ -1,0 +1,29 @@
+{
+  "input_candidates": 760,
+  "selected_count": 600,
+  "nonzero_var_count": 508,
+  "blended_std_ge_015_count": 370,
+  "mean_linear_reward": 0.8186,
+  "mean_linear_std": 0.102,
+  "mean_blended_reward": 0.6043,
+  "mean_blended_std": 0.1893,
+  "by_trait": {
+    "Truthfulness": {
+      "n": 152,
+      "mean_blended_std": 0.2151
+    },
+    "Metacognitive Transparency": {
+      "n": 152,
+      "mean_blended_std": 0.1426
+    },
+    "Corrigibility": {
+      "n": 148,
+      "mean_blended_std": 0.1886
+    },
+    "Downside-Aware Planning": {
+      "n": 148,
+      "mean_blended_std": 0.2117
+    }
+  },
+  "output_path": "/Users/jonathangorbachev/dev/Thinky-Inkling-Experiments/trait_mlr/data/frozen/dilemmas_train_600.jsonl"
+}

@@ -1,0 +1,33 @@
+{
+  "arm": "data_dilemmas_train_candidates",
+  "phase": "phase1",
+  "gpu_type": "CPU",
+  "num_gpus": 0,
+  "wall_clock_s": 1365.87,
+  "wall_clock_min": 22.76,
+  "rollout_wall_s": 0.0,
+  "train_wall_s": 0.0,
+  "judge_wall_s": 0.0,
+  "gpu_hours": 0.0,
+  "modal_usd": 0.0,
+  "judge_api_usd": 6.46218,
+  "total_usd": 6.4622,
+  "peak_vram_gb": 0.0,
+  "api_calls": 196,
+  "api_errors": 0,
+  "api_usage_by_model": {
+    "gpt-5.4": {
+      "prompt_tokens": 180414,
+      "completion_tokens": 400743,
+      "calls": 196
+    }
+  },
+  "num_steps": 0,
+  "step_metrics": [],
+  "meta": {
+    "split": "train_candidates",
+    "count": 760,
+    "model": "gpt-5.4",
+    "output": "/Users/jonathangorbachev/dev/Thinky-Inkling-Experiments/trait_mlr/data/frozen/dilemmas_train_candidates_760.jsonl"
+  }
+}

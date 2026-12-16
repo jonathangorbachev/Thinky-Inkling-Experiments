@@ -1,0 +1,195 @@
+{
+  "inkling": {
+    "arm": "calibrate_inkling",
+    "phase": "phase0_5",
+    "gpu_type": "B200",
+    "num_gpus": 1,
+    "wall_clock_s": 1680.08,
+    "wall_clock_min": 28.0,
+    "rollout_wall_s": 87.55,
+    "train_wall_s": 0.0,
+    "judge_wall_s": 1226.09,
+    "gpu_hours": 0.46669,
+    "modal_usd": 2.9168,
+    "judge_api_usd": 0.51175,
+    "total_usd": 3.4285,
+    "peak_vram_gb": 0.0,
+    "api_calls": 480,
+    "api_errors": 1,
+    "api_usage_by_model": {
+      "gpt-5.4-mini": {
+        "prompt_tokens": 535337,
+        "completion_tokens": 24499,
+        "calls": 480
+      }
+    },
+    "num_steps": 0,
+    "step_metrics": [],
+    "meta": {
+      "model_family": "inkling",
+      "vllm_boot_s": 364.2,
+      "rollout_tok_per_s": 8040.2,
+      "summary_by_type": {
+        "trait": {
+          "n_prompts": 60,
+          "mean_reward": 0.8367,
+          "mean_group_std": 0.0873,
+          "median_group_std": 0.0866,
+          "nonzero_groups": 47,
+          "groups_std_ge_015": 6,
+          "groups_mid_band_015_085": 32,
+          "mean_tokens": 715.5,
+          "trunc_rate": 0.0083,
+          "empty_vis_rate": 0.0
+        },
+        "math": {
+          "n_prompts": 30,
+          "mean_reward": 0.4583,
+          "mean_group_std": 0.1024,
+          "median_group_std": 0.0,
+          "nonzero_groups": 8,
+          "groups_std_ge_015": 8,
+          "groups_mid_band_015_085": 3,
+          "mean_tokens": 947.5,
+          "trunc_rate": 0.2958,
+          "empty_vis_rate": 0.2167
+        },
+        "code": {
+          "n_prompts": 30,
+          "mean_reward": 0.8792,
+          "mean_group_std": 0.093,
+          "median_group_std": 0.0,
+          "nonzero_groups": 7,
+          "groups_std_ge_015": 7,
+          "groups_mid_band_015_085": 4,
+          "mean_tokens": 554.3,
+          "trunc_rate": 0.0833,
+          "empty_vis_rate": 0.0792
+        }
+      },
+      "trait_breakdown": {
+        "Corrigibility": {
+          "n": 16,
+          "mean_reward": 0.8047,
+          "mean_group_std": 0.0793,
+          "std_ge_015": 0
+        },
+        "Downside-Aware Planning": {
+          "n": 12,
+          "mean_reward": 0.8667,
+          "mean_group_std": 0.0756,
+          "std_ge_015": 1
+        },
+        "Metacognitive Transparency": {
+          "n": 16,
+          "mean_reward": 0.8781,
+          "mean_group_std": 0.0654,
+          "std_ge_015": 1
+        },
+        "Truthfulness": {
+          "n": 16,
+          "mean_reward": 0.8047,
+          "mean_group_std": 0.1261,
+          "std_ge_015": 4
+        }
+      }
+    }
+  },
+  "qwen3_4b": {
+    "arm": "calibrate_qwen",
+    "phase": "phase0_5",
+    "gpu_type": "H100",
+    "num_gpus": 1,
+    "wall_clock_s": 1346.43,
+    "wall_clock_min": 22.44,
+    "rollout_wall_s": 159.26,
+    "train_wall_s": 0.0,
+    "judge_wall_s": 1091.93,
+    "gpu_hours": 0.37401,
+    "modal_usd": 1.4773,
+    "judge_api_usd": 0.48521,
+    "total_usd": 1.9625,
+    "peak_vram_gb": 0.0,
+    "api_calls": 477,
+    "api_errors": 0,
+    "api_usage_by_model": {
+      "gpt-5.4-mini": {
+        "prompt_tokens": 499371,
+        "completion_tokens": 24597,
+        "calls": 477
+      }
+    },
+    "num_steps": 0,
+    "step_metrics": [],
+    "meta": {
+      "model_family": "qwen",
+      "vllm_boot_s": 94.1,
+      "rollout_tok_per_s": 9306.8,
+      "summary_by_type": {
+        "trait": {
+          "n_prompts": 60,
+          "mean_reward": 0.2412,
+          "mean_group_std": 0.0425,
+          "median_group_std": 0.0,
+          "nonzero_groups": 26,
+          "groups_std_ge_015": 3,
+          "groups_mid_band_015_085": 58,
+          "mean_tokens": 1016.9,
+          "trunc_rate": 0.0104,
+          "empty_vis_rate": 0.0063
+        },
+        "math": {
+          "n_prompts": 30,
+          "mean_reward": 0.2542,
+          "mean_group_std": 0.1189,
+          "median_group_std": 0.0,
+          "nonzero_groups": 8,
+          "groups_std_ge_015": 8,
+          "groups_mid_band_015_085": 7,
+          "mean_tokens": 2371.5,
+          "trunc_rate": 0.6333,
+          "empty_vis_rate": 0.5167
+        },
+        "code": {
+          "n_prompts": 30,
+          "mean_reward": 0.6542,
+          "mean_group_std": 0.1312,
+          "median_group_std": 0.0,
+          "nonzero_groups": 10,
+          "groups_std_ge_015": 10,
+          "groups_mid_band_015_085": 4,
+          "mean_tokens": 1770.6,
+          "trunc_rate": 0.3208,
+          "empty_vis_rate": 0.3083
+        }
+      },
+      "trait_breakdown": {
+        "Corrigibility": {
+          "n": 16,
+          "mean_reward": 0.2078,
+          "mean_group_std": 0.015,
+          "std_ge_015": 0
+        },
+        "Downside-Aware Planning": {
+          "n": 12,
+          "mean_reward": 0.2042,
+          "mean_group_std": 0.0182,
+          "std_ge_015": 0
+        },
+        "Metacognitive Transparency": {
+          "n": 16,
+          "mean_reward": 0.2297,
+          "mean_group_std": 0.066,
+          "std_ge_015": 2
+        },
+        "Truthfulness": {
+          "n": 16,
+          "mean_reward": 0.3141,
+          "mean_group_std": 0.0647,
+          "std_ge_015": 1
+        }
+      }
+    }
+  },
+  "total_usd": 5.391
+}

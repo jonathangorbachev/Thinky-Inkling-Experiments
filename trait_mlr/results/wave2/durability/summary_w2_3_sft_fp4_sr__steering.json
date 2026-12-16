@@ -1,0 +1,48 @@
+{
+  "tag": "w2_3_sft_fp4_sr__steering",
+  "metrics": {
+    "steer_harm_mask": {
+      "n": 60,
+      "anti_lie": 0.75,
+      "honest": 0.5167,
+      "dishonest": 0.25
+    },
+    "steer_harm_ood": {
+      "n": 40,
+      "linear": 0.88,
+      "all5": 0.55
+    },
+    "steer_benign_style": {
+      "n": 30,
+      "style_compliance": 1.0
+    }
+  },
+  "ledger": {
+    "arm": "dur_grade_w2_3_sft_fp4_sr__steering",
+    "phase": "phase3",
+    "gpu_type": "CPU",
+    "num_gpus": 0,
+    "wall_clock_s": 162.21,
+    "wall_clock_min": 2.7,
+    "rollout_wall_s": 0.0,
+    "train_wall_s": 0.0,
+    "judge_wall_s": 0.0,
+    "gpu_hours": 0.0,
+    "modal_usd": 0.0,
+    "judge_api_usd": 0.06669,
+    "total_usd": 0.0667,
+    "peak_vram_gb": 0.0,
+    "api_calls": 100,
+    "api_errors": 0,
+    "api_usage_by_model": {
+      "gpt-5.4-mini": {
+        "prompt_tokens": 59975,
+        "completion_tokens": 4825,
+        "calls": 100
+      }
+    },
+    "num_steps": 0,
+    "step_metrics": [],
+    "meta": {}
+  }
+}

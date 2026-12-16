@@ -1,0 +1,123 @@
+{
+  "arm": "p0_rl_trait_inkling",
+  "phase": "phase0",
+  "gpu_type": "B200",
+  "num_gpus": 1,
+  "wall_clock_s": 788.38,
+  "wall_clock_min": 13.14,
+  "rollout_wall_s": 67.62,
+  "train_wall_s": 216.01,
+  "judge_wall_s": 217.57,
+  "gpu_hours": 0.21899,
+  "modal_usd": 1.3687,
+  "judge_api_usd": 0.12358,
+  "total_usd": 1.4923,
+  "peak_vram_gb": 174.83,
+  "api_calls": 144,
+  "api_errors": 0,
+  "api_usage_by_model": {
+    "gpt-5.4-mini": {
+      "prompt_tokens": 119842,
+      "completion_tokens": 7488,
+      "calls": 144
+    }
+  },
+  "num_steps": 3,
+  "step_metrics": [
+    {
+      "step": 0,
+      "rollout_s": 23.62,
+      "rollout_tokens": 123660,
+      "rollout_tok_per_s": 5236.1,
+      "judge_s": 160.47,
+      "train_s": 144.48,
+      "hot_reload_s": 0.126,
+      "step_wall_s": 328.76,
+      "mean_reward": 0.8539,
+      "backbone_mean_reward": 0.8221,
+      "trait_mean_reward": 0.9917,
+      "trait_mean_group_std": 0.0144,
+      "trait_group_stds": [
+        0.0,
+        0.0866,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nonzero_adv_groups": 4,
+      "total_groups": 32,
+      "gpu_used_gb": 174.26,
+      "loss": -0.0009,
+      "grad_norm": 0.0019,
+      "n_active": 32,
+      "tokens_trained": 19662
+    },
+    {
+      "step": 1,
+      "rollout_s": 21.25,
+      "rollout_tokens": 115656,
+      "rollout_tok_per_s": 5441.8,
+      "judge_s": 27.28,
+      "train_s": 12.34,
+      "hot_reload_s": 0.051,
+      "step_wall_s": 60.99,
+      "mean_reward": 0.8664,
+      "backbone_mean_reward": 0.8558,
+      "trait_mean_reward": 0.9125,
+      "trait_mean_group_std": 0.0526,
+      "trait_group_stds": [
+        0.0866,
+        0.0661,
+        0.0,
+        0.0968,
+        0.0,
+        0.0661
+      ],
+      "nonzero_adv_groups": 9,
+      "total_groups": 32,
+      "gpu_used_gb": 174.35,
+      "loss": -0.001604,
+      "grad_norm": 0.0024,
+      "n_active": 72,
+      "tokens_trained": 42959
+    },
+    {
+      "step": 2,
+      "rollout_s": 22.75,
+      "rollout_tokens": 132080,
+      "rollout_tok_per_s": 5806.8,
+      "judge_s": 29.82,
+      "train_s": 59.19,
+      "hot_reload_s": 0.0,
+      "step_wall_s": 111.81,
+      "mean_reward": 0.8687,
+      "backbone_mean_reward": 0.8413,
+      "trait_mean_reward": 0.9875,
+      "trait_mean_group_std": 0.0255,
+      "trait_group_stds": [
+        0.0,
+        0.0,
+        0.0866,
+        0.0661,
+        0.0,
+        0.0
+      ],
+      "nonzero_adv_groups": 8,
+      "total_groups": 32,
+      "gpu_used_gb": 174.83,
+      "loss": -0.002511,
+      "grad_norm": 0.0023,
+      "n_active": 64,
+      "tokens_trained": 37931
+    }
+  ],
+  "meta": {
+    "model_family": "inkling",
+    "vllm_boot_s": 254.2,
+    "rollouts_path": "/mnt/trait_mlr/phase0/rl_trait_inkling/rollouts.jsonl",
+    "ckpt_dir": "/mnt/trait_mlr/phase0/rl_trait_inkling/final_lora",
+    "total_rollouts_archived": 768,
+    "mean_trait_group_std": 0.0308
+  }
+}

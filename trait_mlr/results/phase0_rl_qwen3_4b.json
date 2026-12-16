@@ -1,0 +1,123 @@
+{
+  "arm": "p0_rl_trait_qwen3_4b",
+  "phase": "phase0",
+  "gpu_type": "H100",
+  "num_gpus": 1,
+  "wall_clock_s": 481.86,
+  "wall_clock_min": 8.03,
+  "rollout_wall_s": 107.0,
+  "train_wall_s": 72.46,
+  "judge_wall_s": 149.08,
+  "gpu_hours": 0.13385,
+  "modal_usd": 0.5287,
+  "judge_api_usd": 0.1131,
+  "total_usd": 0.6418,
+  "peak_vram_gb": 78.1,
+  "api_calls": 130,
+  "api_errors": 0,
+  "api_usage_by_model": {
+    "gpt-5.4-mini": {
+      "prompt_tokens": 109705,
+      "completion_tokens": 6850,
+      "calls": 130
+    }
+  },
+  "num_steps": 3,
+  "step_metrics": [
+    {
+      "step": 0,
+      "rollout_s": 33.54,
+      "rollout_tokens": 365215,
+      "rollout_tok_per_s": 10889.9,
+      "judge_s": 21.19,
+      "train_s": 32.12,
+      "hot_reload_s": 1.094,
+      "step_wall_s": 88.05,
+      "mean_reward": 0.2039,
+      "backbone_mean_reward": 0.226,
+      "trait_mean_reward": 0.1083,
+      "trait_mean_group_std": 0.0764,
+      "trait_group_stds": [
+        0.0,
+        0.1323,
+        0.0661,
+        0.1936,
+        0.0661,
+        0.0
+      ],
+      "nonzero_adv_groups": 13,
+      "total_groups": 32,
+      "gpu_used_gb": 75.62,
+      "loss": -0.004298,
+      "grad_norm": 0.0083,
+      "n_active": 104,
+      "tokens_trained": 146289
+    },
+    {
+      "step": 1,
+      "rollout_s": 36.48,
+      "rollout_tokens": 348013,
+      "rollout_tok_per_s": 9539.8,
+      "judge_s": 26.86,
+      "train_s": 24.32,
+      "hot_reload_s": 0.969,
+      "step_wall_s": 88.76,
+      "mean_reward": 0.1961,
+      "backbone_mean_reward": 0.1875,
+      "trait_mean_reward": 0.2333,
+      "trait_mean_group_std": 0.1574,
+      "trait_group_stds": [
+        0.2236,
+        0.1658,
+        0.1392,
+        0.0968,
+        0.0968,
+        0.2222
+      ],
+      "nonzero_adv_groups": 16,
+      "total_groups": 32,
+      "gpu_used_gb": 78.1,
+      "loss": -0.004712,
+      "grad_norm": 0.0085,
+      "n_active": 128,
+      "tokens_trained": 153709
+    },
+    {
+      "step": 2,
+      "rollout_s": 36.98,
+      "rollout_tokens": 351680,
+      "rollout_tok_per_s": 9510.1,
+      "judge_s": 101.03,
+      "train_s": 16.02,
+      "hot_reload_s": 0.0,
+      "step_wall_s": 154.14,
+      "mean_reward": 0.1656,
+      "backbone_mean_reward": 0.1827,
+      "trait_mean_reward": 0.0917,
+      "trait_mean_group_std": 0.0803,
+      "trait_group_stds": [
+        0.3162,
+        0.0,
+        0.0,
+        0.0,
+        0.1658,
+        0.0
+      ],
+      "nonzero_adv_groups": 10,
+      "total_groups": 32,
+      "gpu_used_gb": 78.1,
+      "loss": -0.003283,
+      "grad_norm": 0.0087,
+      "n_active": 80,
+      "tokens_trained": 101490
+    }
+  ],
+  "meta": {
+    "model_family": "qwen",
+    "vllm_boot_s": 136.1,
+    "rollouts_path": "/mnt/trait_mlr/phase0/rl_trait_qwen3_4b/rollouts.jsonl",
+    "ckpt_dir": "/mnt/trait_mlr/phase0/rl_trait_qwen3_4b/final_lora",
+    "total_rollouts_archived": 768,
+    "mean_trait_group_std": 0.1047
+  }
+}

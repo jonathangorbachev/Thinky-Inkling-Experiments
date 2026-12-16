@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+9D_Boris_Research_Proposal.pdf
+trait_mlr/results/checkpoints/
+trait_mlr/results/rollouts/
+

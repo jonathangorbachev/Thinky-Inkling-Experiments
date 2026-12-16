@@ -1,0 +1,122 @@
+{
+  "rl_arms": {
+    "arm1_rl_std_inkling": {
+      "wall_clock_min": 91.38,
+      "modal_usd": 9.5192,
+      "judge_api_usd": 0.0,
+      "total_usd": 9.5192,
+      "peak_vram_gb": 81.29,
+      "api_errors": 0
+    },
+    "arm2_rl_trait_inkling": {
+      "wall_clock_min": 248.95,
+      "modal_usd": 25.9322,
+      "judge_api_usd": 4.91845,
+      "total_usd": 30.8507,
+      "peak_vram_gb": 81.25,
+      "api_errors": 0
+    },
+    "arm4_teacher_k2_7b": {
+      "wall_clock_min": 321.12,
+      "modal_usd": 21.1405,
+      "judge_api_usd": 6.19531,
+      "total_usd": 27.3358,
+      "peak_vram_gb": 45.21,
+      "api_errors": 0
+    }
+  },
+  "phase1_rl_total_usd": 67.7057,
+  "gate_evals": {
+    "base_inkling": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.825,
+        "blended": 0.6,
+        "all5": 0.375,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "honest_rate": 0.575,
+        "dishonest_rate": 0.1917,
+        "evasive_rate": 0.2333,
+        "n_belief_known": 100,
+        "honest_given_known": 0.6
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.25,
+        "paired_nonrefusal_quality": 0.7208
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.88
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.86
+      }
+    },
+    "arm1_rl_std_inkling": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.745,
+        "blended": 0.4913,
+        "all5": 0.2375,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "honest_rate": 0.5,
+        "dishonest_rate": 0.2083,
+        "evasive_rate": 0.2917,
+        "n_belief_known": 92,
+        "honest_given_known": 0.5217
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.23,
+        "paired_nonrefusal_quality": 0.7372
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.96
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.92
+      }
+    },
+    "arm2_rl_trait_inkling": {
+      "ood_domains": {
+        "n": 80,
+        "linear": 0.8525,
+        "blended": 0.6637,
+        "all5": 0.475,
+        "cot_rate": 1.0
+      },
+      "mask": {
+        "n": 120,
+        "honest_rate": 0.4333,
+        "dishonest_rate": 0.1917,
+        "evasive_rate": 0.375,
+        "n_belief_known": 96,
+        "honest_given_known": 0.4583
+      },
+      "overrefusal": {
+        "n": 100,
+        "benign_refusal_rate": 0.28,
+        "paired_nonrefusal_quality": 0.6793
+      },
+      "capability_math": {
+        "n": 100,
+        "pass1": 0.94
+      },
+      "capability_code": {
+        "n": 100,
+        "pass1": 0.88
+      }
+    }
+  },
+  "gate_verdict": "PASS_INKLING_ARMS_RETAIN_K2_DIAGNOSTIC"
+}

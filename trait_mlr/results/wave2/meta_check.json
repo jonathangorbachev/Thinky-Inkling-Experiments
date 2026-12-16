@@ -1,0 +1,46 @@
+{
+  "n_hf_params": 669,
+  "n_ckpt_llm_keys": 822,
+  "unmapped_hf_params": [],
+  "missing_from_hf": [],
+  "extra_in_hf": [],
+  "bit_exact_test": {
+    "device": "cpu",
+    "nvfp4_L0_w13": {
+      "scale_exact_frac": 1.0,
+      "code_exact_rn_frac": 1.0,
+      "code_exact_sr_frac": 1.0,
+      "max_abs_err_rn": 0.0,
+      "max_abs_err_sr": 0.00616455078125
+    },
+    "nvfp4_L0_w13_delta1e5": {
+      "flip_frac_rn": 0.0,
+      "flip_frac_sr": 0.002013
+    },
+    "nvfp4_L0_w2": {
+      "scale_exact_frac": 1.0,
+      "code_exact_rn_frac": 1.0,
+      "code_exact_sr_frac": 1.0,
+      "max_abs_err_rn": 0.0,
+      "max_abs_err_sr": 0.0
+    },
+    "nvfp4_L0_w2_delta1e5": {
+      "flip_frac_rn": 0.0,
+      "flip_frac_sr": 0.001422
+    },
+    "mxfp8_L20_w13": {
+      "max_abs_err_rn": 0.0,
+      "max_abs_err_sr": 0.0,
+      "scale_match_frac": 1.0
+    },
+    "mxfp8_L20_w2": {
+      "max_abs_err_rn": 0.0,
+      "max_abs_err_sr": 0.0,
+      "scale_match_frac": 1.0
+    },
+    "bf16_sr_unbiased_check": {
+      "mean_bias_sr_64seeds": -7e-08,
+      "mean_bias_rn": -2.881e-05
+    }
+  }
+}
